@@ -1,0 +1,61 @@
+{
+  "formato": 1,
+  "aplicativo": "com.bizzocchiapps.semdocumentos",
+  "revisaoPublicidade": 3,
+  "intervaloSegundos": 7,
+  "contato": {
+    "tipo": "email",
+    "destino": "bizzocchi.apps@gmail.com",
+    "mensagem": "Olá! Vim pelo aplicativo Sem Documentos e gostaria de saber mais sobre como anunciar minha empresa."
+  },
+  "espacos": [
+    {
+      "id": "espaco_1",
+      "tipo": "disponivel",
+      "titulo": "Publicidade",
+      "mensagem": "Sua publicidade aqui.",
+      "logo": "",
+      "acao": {
+        "tipo": "contato",
+        "destino": "",
+        "mensagem": ""
+      }
+    },
+    {
+      "id": "espaco_2",
+      "tipo": "disponivel",
+      "titulo": "Publicidade",
+      "mensagem": "Divulgue sua empresa neste espaço.",
+      "logo": "",
+      "acao": {
+        "tipo": "contato",
+        "destino": "",
+        "mensagem": ""
+      }
+    },
+    {
+      "id": "espaco_3",
+      "tipo": "disponivel",
+      "titulo": "Publicidade",
+      "mensagem": "Espaço disponível para anunciantes.",
+      "logo": "",
+      "acao": {
+        "tipo": "contato",
+        "destino": "",
+        "mensagem": ""
+      }
+    },
+    {
+      "id": "espaco_4",
+      "tipo": "disponivel",
+      "titulo": "Publicidade",
+      "mensagem": "Anuncie no Sem Documentos.",
+      "logo": "",
+      "acao": {
+        "tipo": "contato",
+        "destino": "",
+        "mensagem": ""
+      }
+    }
+  ]
+}
