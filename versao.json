@@ -1,0 +1,13 @@
+{
+  "formato": 1,
+  "aplicativo": "com.bizzocchiapps.semdocumentos",
+  "revisaoConteudo": 2,
+  "codigoAppMinimo": 1,
+  "codigoAppDisponivel": 1,
+  "publicadoNaPlayStore": false,
+  "dataPacote": "2026-12-30",
+  "arquivoPacote": "pacote.json",
+  "novidades": [
+    "Pacote inicial de atualização online, com os dados de serviços e orientações existentes."
+  ]
+}

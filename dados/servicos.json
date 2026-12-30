@@ -1,0 +1,176 @@
+{
+  "formato": 1,
+  "servicos": [
+    {
+      "id": "bo_online",
+      "categoria": "boletim_ocorrencia",
+      "nome": "Boletim de ocorrência online",
+      "orgao": "Ministério da Justiça e Segurança Pública",
+      "descricao": "Registre ocorrências pela Delegacia Virtual (DEVIR) nos estados participantes. Confira as ocorrências aceitas; se seu estado não estiver disponível, utilize o canal estadual.",
+      "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "celular_seguro",
+      "categoria": "perdi_tudo",
+      "nome": "Celular Seguro",
+      "orgao": "Ministério da Justiça e Segurança Pública",
+      "descricao": "Saiba como emitir alerta em caso de perda, furto ou roubo de aparelho e solicitar bloqueios junto às instituições participantes.",
+      "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/emitir-alerta/",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "recuperar_govbr",
+      "categoria": "perdi_tudo",
+      "nome": "Recuperar acesso à conta gov.br",
+      "orgao": "Governo Digital",
+      "descricao": "Consulte os métodos oficiais de recuperação de senha e acesso à conta gov.br.",
+      "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "atendimento_govbr",
+      "categoria": "agendamento_atendimento",
+      "nome": "Atendimento da conta gov.br",
+      "orgao": "Governo Digital",
+      "descricao": "Solicite suporte quando as orientações de recuperação não resolverem a dificuldade de acesso à sua conta.",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-atendimento-conta-gov.br?id=13841&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cin",
+      "categoria": "rg",
+      "nome": "RG / CIN — Onde emitir",
+      "orgao": "Governo Digital",
+      "descricao": "Encontre orientações para emitir a Carteira de Identidade Nacional nos órgãos de identificação dos estados e do Distrito Federal. Consulte os requisitos e agendamento locais.",
+      "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cin_segunda_via",
+      "categoria": "rg",
+      "nome": "CIN — Segunda via",
+      "orgao": "Governo Digital",
+      "descricao": "Consulte as orientações oficiais para solicitar outra via da Carteira de Identidade Nacional junto aos órgãos de identificação estaduais ou distrital.",
+      "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cpf_comprovante",
+      "categoria": "cpf",
+      "nome": "Obter comprovante de CPF",
+      "orgao": "Receita Federal",
+      "descricao": "Acesse o serviço para obter o comprovante de inscrição no CPF. Se não souber seu número, consulte as opções de atendimento da Receita Federal.",
+      "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cpf_situacao",
+      "categoria": "cpf",
+      "nome": "Consultar situação cadastral do CPF",
+      "orgao": "Receita Federal",
+      "descricao": "Consulte sua situação cadastral e emita o comprovante correspondente.",
+      "url": "https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas?id=13362&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cnh_digital",
+      "categoria": "cnh",
+      "nome": "CNH Digital",
+      "orgao": "Secretaria Nacional de Trânsito (Senatran)",
+      "descricao": "Consulte os requisitos e instruções para acessar a versão digital da habilitação pelo aplicativo oficial CNH do Brasil. Para outra via física, consulte o Detran responsável.",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cnh_consulta",
+      "categoria": "cnh",
+      "nome": "Consultar dados da habilitação",
+      "orgao": "Secretaria Nacional de Trânsito (Senatran)",
+      "descricao": "Consulte as informações registradas da sua habilitação e seu histórico de emissão.",
+      "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "passaporte_novo",
+      "categoria": "passaporte",
+      "nome": "Solicitar passaporte",
+      "orgao": "Polícia Federal",
+      "descricao": "Acesse o serviço oficial de solicitação de passaporte no Brasil, com requisitos, formulário e instruções para atendimento.",
+      "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "passaporte_perda",
+      "categoria": "passaporte",
+      "nome": "Passaporte perdido, furtado ou roubado",
+      "orgao": "Polícia Federal",
+      "descricao": "Veja como comunicar a ocorrência e quais providências adotar no Brasil ou no exterior.",
+      "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "titulo_eleitor",
+      "categoria": "titulo_eleitor",
+      "nome": "Autoatendimento Eleitoral",
+      "orgao": "Tribunal Superior Eleitoral (TSE)",
+      "descricao": "Acesse os serviços eleitorais, incluindo a impressão do título e a consulta das opções de atendimento da Justiça Eleitoral.",
+      "url": "https://www.tse.jus.br/servicos-eleitorais/titulo-eleitoral/autoatendimento-eleitoral",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "ctps",
+      "categoria": "carteira_trabalho",
+      "nome": "Carteira de Trabalho Digital",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "descricao": "Acesse as instruções para obter a Carteira de Trabalho Digital e consultar os registros profissionais disponíveis.",
+      "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho?id=2523&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "certidoes",
+      "categoria": "certidoes",
+      "nome": "Certidões de nascimento, casamento e óbito",
+      "orgao": "Portal do Registro Civil (ON-RCPN)",
+      "descricao": "Solicite certidões pelos canais do Registro Civil. Confira os custos, eventuais gratuidades e a disponibilidade antes de fazer o pedido.",
+      "url": "https://registrocivil.org.br/",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "meu_sus",
+      "categoria": "cartao_sus",
+      "nome": "Meu SUS Digital",
+      "orgao": "Ministério da Saúde",
+      "descricao": "Consulte informações de saúde e o cartão do SUS digital usando sua conta gov.br. Para emissão de novo cartão ou impressão presencial, procure um estabelecimento de saúde.",
+      "url": "https://meususdigital.saude.gov.br/login",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "abono_salarial",
+      "categoria": "pis_pasep",
+      "nome": "PIS / PASEP — Abono salarial",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "descricao": "Consulte orientações oficiais sobre abono salarial e os canais de atendimento. Não corresponde à emissão de cartão PIS/PASEP.",
+      "url": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial?id=9038&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cnis",
+      "categoria": "outros_documentos",
+      "nome": "Extrato previdenciário (CNIS)",
+      "orgao": "Instituto Nacional do Seguro Social (INSS)",
+      "descricao": "Obtenha o extrato de vínculos, remunerações e contribuições previdenciárias pelos canais do INSS.",
+      "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "retorno_brasil",
+      "categoria": "exterior",
+      "nome": "Autorização de Retorno ao Brasil",
+      "orgao": "Ministério das Relações Exteriores",
+      "descricao": "Consulte os requisitos do documento de retorno para quem está no exterior e não consegue obter passaporte, conforme análise da repartição consular.",
+      "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico",
+      "conferidoEm": "2026-12-30"
+    }
+  ]
+}

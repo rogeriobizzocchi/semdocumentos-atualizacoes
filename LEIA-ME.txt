@@ -1,0 +1,38 @@
+SEM DOCUMENTOS - BizzocchiApps
+REPOSITÓRIO DE CONTEÚDO ONLINE (separado do projeto DocFacil).
+
+PRIMEIRA PUBLICAÇÃO
+1. Crie o repositório público semdocumentos-atualizacoes no seu GitHub.
+2. Copie os arquivos desta pasta ao repositório e publique na branch main.
+3. No DocFacil/dados/config-atualizacao.json, preencha urlManifesto com o URL real:
+   https://raw.githubusercontent.com/SEU_USUARIO/semdocumentos-atualizacoes/main/versao.json
+   Substitua SEU_USUARIO pelo nome real da sua conta. Não use o exemplo sem alterar.
+4. Salve e teste via Live Server. Em Atualizações e Novidades, toque Atualizar agora.
+   A primeira atualização instala a revisão 2 do conteúdo. Reabra o app e verifique.
+   A revisão 2 tem os mesmos dados iniciais já existentes; serve para validar o mecanismo.
+
+NAS PRÓXIMAS ATUALIZAÇÕES
+1. Edite os arquivos na pasta dados deste repositório (não os do DocFacil instalado).
+2. Em versao.json, aumente revisaoConteudo (3, 4, 5...), atualize dataPacote e novidades.
+3. Abra o terminal nesta pasta e execute: node gerar-pacote.mjs
+4. Confirme que versao.json, pacote.json e dados estão na mesma revisão. Commit e push juntos.
+5. Teste no app. Não reutilize nem reduza a revisão já publicada.
+O aplicativo consulta apenas versao.json e pacote.json; os arquivos dados são fontes de edição.
+Se precisar corrigir uma revisão já publicada, use uma revisão maior com os dados corrigidos.
+O pacote completo tem limite de 1,8 MB nesta arquitetura; arquivos de imagens e JS não são baixados.
+
+VERSÃO DO APK/AAB
+codigoAppMinimo e codigoAppDisponivel são códigos numéricos da versão do aplicativo.
+Não altere codigoAppDisponivel nem publicadoNaPlayStore até haver uma versão realmente publicada.
+Quando lançar novo AAB com dados atualizados embutidos, ajuste CODIGO_APP e REVISAO_LOCAL
+em dados-online.js e o versionCode Android correspondente. A revisão embutida não deve diminuir
+em relação à versão do conteúdo usada na compilação.
+Se precisar alterar o esquema, adicionar categorias/ícones ou novos arquivos, atualize o app
+e o validador antes de publicar o novo formato. Publicidade ainda será implementada separadamente.
+
+PRIVACIDADE E PROTEÇÃO
+Somente informações públicas de orientação devem entrar neste repositório.
+Nunca publique senhas, tokens, números de documentos, dados de usuários ou chaves de assinatura.
+Proteja a conta GitHub com autenticação de dois fatores.
+A conexão usa HTTPS. O app aceita apenas o endereço configurado localmente e valida estrutura,
+revisão, compatibilidade e domínios de links. Isso não substitui a revisão editorial do conteúdo.

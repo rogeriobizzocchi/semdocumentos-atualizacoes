@@ -1,0 +1,32 @@
+{
+  "formato": 1,
+  "ufs": [
+    {"uf":"AC","nome":"Acre","regiao":"Norte","bandeira":"ac.png"},
+    {"uf":"AL","nome":"Alagoas","regiao":"Nordeste","bandeira":"al.png"},
+    {"uf":"AP","nome":"Amapá","regiao":"Norte","bandeira":"ap.png"},
+    {"uf":"AM","nome":"Amazonas","regiao":"Norte","bandeira":"am.png"},
+    {"uf":"BA","nome":"Bahia","regiao":"Nordeste","bandeira":"ba.png"},
+    {"uf":"CE","nome":"Ceará","regiao":"Nordeste","bandeira":"ce.png"},
+    {"uf":"DF","nome":"Distrito Federal","regiao":"Centro-Oeste","bandeira":"df.png"},
+    {"uf":"ES","nome":"Espírito Santo","regiao":"Sudeste","bandeira":"es.png"},
+    {"uf":"GO","nome":"Goiás","regiao":"Centro-Oeste","bandeira":"go.png"},
+    {"uf":"MA","nome":"Maranhão","regiao":"Nordeste","bandeira":"ma.png"},
+    {"uf":"MT","nome":"Mato Grosso","regiao":"Centro-Oeste","bandeira":"mt.png"},
+    {"uf":"MS","nome":"Mato Grosso do Sul","regiao":"Centro-Oeste","bandeira":"ms.png"},
+    {"uf":"MG","nome":"Minas Gerais","regiao":"Sudeste","bandeira":"mg.png"},
+    {"uf":"PA","nome":"Pará","regiao":"Norte","bandeira":"pa.png"},
+    {"uf":"PB","nome":"Paraíba","regiao":"Nordeste","bandeira":"pb.png"},
+    {"uf":"PR","nome":"Paraná","regiao":"Sul","bandeira":"pr.png"},
+    {"uf":"PE","nome":"Pernambuco","regiao":"Nordeste","bandeira":"pe.png"},
+    {"uf":"PI","nome":"Piauí","regiao":"Nordeste","bandeira":"pi.png"},
+    {"uf":"RJ","nome":"Rio de Janeiro","regiao":"Sudeste","bandeira":"rj.png"},
+    {"uf":"RN","nome":"Rio Grande do Norte","regiao":"Nordeste","bandeira":"rn.png"},
+    {"uf":"RS","nome":"Rio Grande do Sul","regiao":"Sul","bandeira":"rs.png"},
+    {"uf":"RO","nome":"Rondônia","regiao":"Norte","bandeira":"ro.png"},
+    {"uf":"RR","nome":"Roraima","regiao":"Norte","bandeira":"rr.png"},
+    {"uf":"SC","nome":"Santa Catarina","regiao":"Sul","bandeira":"sc.png"},
+    {"uf":"SP","nome":"São Paulo","regiao":"Sudeste","bandeira":"sp.png"},
+    {"uf":"SE","nome":"Sergipe","regiao":"Nordeste","bandeira":"se.png"},
+    {"uf":"TO","nome":"Tocantins","regiao":"Norte","bandeira":"to.png"}
+  ]
+}

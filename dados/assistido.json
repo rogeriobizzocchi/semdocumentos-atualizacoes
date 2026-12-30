@@ -1,0 +1,47 @@
+{
+  "formato": 1,
+  "conferidoEm": "2026-12-30",
+  "orientacoes": {
+    "cartoes": {
+      "titulo": "Proteja seus cartões bancários",
+      "texto": "Entre em contato com cada instituição financeira pelos canais oficiais e solicite imediatamente o bloqueio dos cartões perdidos, furtados ou roubados.",
+      "fontes": [{"titulo":"Banco Central — Bloqueio de cartão (Glossário de Cidadania Financeira)","url":"https://www.bcb.gov.br/pre/pef/port/glossario_cidadania_financeira.pdf#page=11"}]
+    },
+    "celular": {
+      "titulo": "Adote medidas de proteção do celular",
+      "texto": "Verifique as medidas de proteção e bloqueio disponíveis nos canais oficiais. Se for aplicável à sua situação, emita um alerta no programa Celular Seguro. O alerta não substitui o boletim de ocorrência e as instituições parceiras aplicam seus próprios procedimentos.",
+      "fontes": [{"titulo":"Ministério da Justiça — Celular Seguro: emitir alerta","url":"https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/emitir-alerta/"}]
+    },
+    "ocorrencia": {
+      "titulo": "Verifique o registro de ocorrência",
+      "texto": "Consulte a Polícia Civil do local onde o fato ocorreu e confirme o procedimento aplicável. O serviço federal de Delegacia Virtual atende somente as unidades federativas que aderiram ao sistema e os fatos aceitos no canal. Caso não esteja disponível, consulte a delegacia competente.",
+      "fontes": [{"titulo":"Gov.br — Registrar Ocorrência Policial Online (DEVIR)","url":"https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"}]
+    },
+    "ocorrencia_sp": {
+      "titulo": "Verifique o registro de ocorrência em São Paulo",
+      "texto": "Para fatos ocorridos em São Paulo, consulte a Delegacia Eletrônica da Polícia Civil. Confira se a natureza do fato pode ser registrada online ou se é necessário atendimento presencial.",
+      "fontes": [{"titulo":"SSP-SP — Delegacia Eletrônica","url":"https://www.portal.ssp.sp.gov.br/servicos/delegacia-eletronica"}]
+    },
+    "conta": {
+      "titulo": "Verifique seu acesso à conta gov.br",
+      "texto": "Se você não consegue acessar sua conta, siga as orientações oficiais de recuperação de senha. Use o canal adequado à sua situação e não informe senhas ou códigos ao Sem Documentos.",
+      "fontes": [{"titulo":"Governo Digital — Recuperar senha da conta gov.br","url":"https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/"}]
+    },
+    "digitais": {
+      "titulo": "Confira os documentos digitais disponíveis",
+      "texto": "Verifique quais documentos você já consegue acessar pelos canais oficiais e quais ainda precisam ser recuperados. Não envie cópias nem números de documentos para este aplicativo.",
+      "fontes": []
+    },
+    "documentos_desconhecidos": {
+      "titulo": "Identifique os documentos que precisa recuperar",
+      "texto": "Faça uma lista dos documentos que estavam com você, sem registrar seus números neste aplicativo. Consulte o Guia de Recuperação para escolher os documentos.",
+      "fontes": []
+    },
+    "exterior_passaporte": {
+      "titulo": "Procure a representação brasileira no exterior",
+      "texto": "Se o passaporte brasileiro foi perdido, furtado ou roubado fora do Brasil, procure a representação diplomática ou consular brasileira competente para receber orientação.",
+      "fontes": [{"titulo":"Polícia Federal — Passaporte roubado, furtado ou extraviado","url":"https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"}]
+    }
+  },
+  "ordemDocumentos": ["rg","cpf","cnh","passaporte","certidoes","titulo_eleitor","carteira_trabalho","cartao_sus","pis_pasep","endereco_comprovantes","outros_documentos"]
+}

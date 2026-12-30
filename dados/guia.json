@@ -1,0 +1,39 @@
+{
+  "formato": 1,
+  "guias": [
+    {
+      "categoria": "cpf",
+      "titulo": "Recuperação do comprovante de CPF",
+      "resumo": "Se perdeu seu cartão de CPF, você pode obter novamente o comprovante de inscrição pelos canais da Receita Federal. O cartão de plástico não é mais produzido.",
+      "etapas": [
+        {
+          "titulo": "Abra o serviço oficial",
+          "texto": "Acesse a página Obter Cartão de CPF no portal gov.br pelo link disponível ao final deste guia."
+        },
+        {
+          "titulo": "Escolha o canal de atendimento",
+          "texto": "Siga as instruções para emitir o comprovante. Informe os dados solicitados somente no serviço oficial, não no Sem Documentos."
+        },
+        {
+          "titulo": "Se não souber seu número de CPF",
+          "texto": "Procure atendimento da Receita Federal. A página do serviço indica as opções de atendimento por e-mail e em unidades presenciais."
+        },
+        {
+          "titulo": "Guarde seu comprovante",
+          "texto": "Você poderá imprimir o comprovante obtido. A Receita Federal informa que o comprovante impresso e o digital dos aplicativos oficiais têm a mesma validade."
+        }
+      ],
+      "observacoes": [
+        "O serviço de obtenção do comprovante é gratuito.",
+        "Se houver necessidade de atendimento por outra pessoa ou por e-mail, confira os requisitos de identificação indicados no portal oficial."
+      ],
+      "fontes": [
+        {
+          "titulo": "Receita Federal — Obter Cartão de CPF (gov.br)",
+          "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
+        }
+      ],
+      "conferidoEm": "2026-12-29"
+    }
+  ]
+}

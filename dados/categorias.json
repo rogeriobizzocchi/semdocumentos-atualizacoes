@@ -1,0 +1,27 @@
+{
+  "formato": 1,
+  "categorias": [
+    {"id":"rg","nome":"RG / CIN","icone":"rg.png","tipo":"documento"},
+    {"id":"cnh","nome":"CNH","icone":"cnh.png","tipo":"documento"},
+    {"id":"passaporte","nome":"Passaporte","icone":"passaporte.png","tipo":"documento"},
+    {"id":"titulo_eleitor","nome":"Título de Eleitor","icone":"titulo_eleitor.png","tipo":"documento"},
+    {"id":"cpf","nome":"CPF","icone":"cpf.png","tipo":"documento"},
+    {"id":"carteira_trabalho","nome":"Carteira de Trabalho","icone":"carteira_trabalho.png","tipo":"documento"},
+    {"id":"certidoes","nome":"Certidões Civis","icone":"certidoes.png","tipo":"documento"},
+    {"id":"cartao_sus","nome":"Cartão do SUS","icone":"cartao_sus.png","tipo":"documento"},
+    {"id":"pis_pasep","nome":"PIS / PASEP","icone":"pis_pasep.png","tipo":"documento"},
+    {"id":"agendamento_atendimento","nome":"Agendamento e Atendimento","icone":"agendamento_atendimento.png","tipo":"orientacao"},
+    {"id":"boletim_ocorrencia","nome":"Boletim de Ocorrência","icone":"boletim_ocorrencia.png","tipo":"orientacao"},
+    {"id":"perdi_tudo","nome":"Perdi Tudo!","icone":"perdi_tudo.png","tipo":"situacao"},
+    {"id":"menores_idade","nome":"Menores de Idade","icone":"menores_idade.png","tipo":"situacao"},
+    {"id":"idosos","nome":"Idosos","icone":"idosos.png","tipo":"situacao"},
+    {"id":"pessoa_deficiencia","nome":"Pessoa com Deficiência","icone":"pessoa_deficiencia.png","tipo":"situacao"},
+    {"id":"exterior","nome":"Brasileiros no Exterior","icone":"exterior.png","tipo":"situacao"},
+    {"id":"endereco_comprovantes","nome":"Endereço e Comprovantes","icone":"endereco_comprovantes.png","tipo":"documento"},
+    {"id":"taxas_custos","nome":"Taxas e Custos","icone":"taxas_custos.png","tipo":"orientacao"},
+    {"id":"prazos_validade","nome":"Prazos e Validade","icone":"prazos_validade.png","tipo":"orientacao"},
+    {"id":"multas_pendencias","nome":"Multas e Pendências","icone":"multas_pendencias.png","tipo":"orientacao"},
+    {"id":"outros_documentos","nome":"Outros Documentos","icone":"outros_documentos.png","tipo":"documento"},
+    {"id":"duvidas_frequentes","nome":"Dúvidas Frequentes","icone":"duvidas_frequentes.png","tipo":"orientacao"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "formato": 1,
+  "perguntas": [
+    {
+      "id": "app_independente",
+      "categoria": "duvidas_frequentes",
+      "pergunta": "O aplicativo Sem Documentos pertence a um órgão público?",
+      "resposta": "Não. O Sem Documentos é um aplicativo independente da BizzocchiApps, criado para organizar orientações sobre recuperação de documentos. Não representa órgãos públicos.",
+      "fontes": []
+    },
+    {
+      "id": "app_emissao",
+      "categoria": "duvidas_frequentes",
+      "pergunta": "O aplicativo emite documentos?",
+      "resposta": "Não. O aplicativo tem finalidade informativa. A emissão, a segunda via e a validação dos documentos devem ser realizadas pelos canais competentes.",
+      "fontes": []
+    },
+    {
+      "id": "app_dados_documentos",
+      "categoria": "duvidas_frequentes",
+      "pergunta": "Preciso digitar meu CPF, RG ou CNH para consultar as orientações?",
+      "resposta": "Não. Para consultar as perguntas e respostas do aplicativo, você não precisa informar o número de seus documentos. Caso acesse um serviço externo, siga as instruções do respectivo órgão responsável.",
+      "fontes": []
+    }
+  ]
+}
