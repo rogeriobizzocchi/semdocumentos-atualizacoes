@@ -1,14 +1,14 @@
 {
   "formato": 1,
   "aplicativo": "com.bizzocchiapps.semdocumentos",
-  "revisaoConteudo": 3,
+  "revisaoConteudo": 4,
   "codigoAppMinimo": 1,
   "codigoAppDisponivel": 1,
   "publicadoNaPlayStore": false,
   "dataPacote": "2026-12-30",
   "arquivoPacote": "pacote.json",
   "novidades": [
-    "Revisão de endereços oficiais: páginas de segunda via de CNH, delegacias e CIN.",
-    "Orientações de acesso ao Meu SUS Digital e ao Cartão do SUS; alternativas para atendimento oficial."
+    "139 perguntas e respostas distribuídas pelas 22 categorias, com orientações e referências oficiais.",
+    "Mantidas as correções de links e os serviços das revisões anteriores."
   ]
 }

@@ -2,15 +2,15 @@
   "manifesto": {
     "formato": 1,
     "aplicativo": "com.bizzocchiapps.semdocumentos",
-    "revisaoConteudo": 3,
+    "revisaoConteudo": 4,
     "codigoAppMinimo": 1,
     "codigoAppDisponivel": 1,
     "publicadoNaPlayStore": false,
     "dataPacote": "2026-12-30",
     "arquivoPacote": "pacote.json",
     "novidades": [
-      "Revisão de endereços oficiais: páginas de segunda via de CNH, delegacias e CIN.",
-      "Orientações de acesso ao Meu SUS Digital e ao Cartão do SUS; alternativas para atendimento oficial."
+      "139 perguntas e respostas distribuídas pelas 22 categorias, com orientações e referências oficiais.",
+      "Mantidas as correções de links e os serviços das revisões anteriores."
     ]
   },
   "dados": {
@@ -173,6 +173,1750 @@
           "categoria": "duvidas_frequentes",
           "pergunta": "Preciso digitar meu CPF, RG ou CNH para consultar as orientações?",
           "resposta": "Não. Para consultar as perguntas e respostas do aplicativo, você não precisa informar o número de seus documentos. Caso acesse um serviço externo, siga as instruções do respectivo órgão responsável.",
+          "fontes": []
+        },
+        {
+          "id": "rg_perda",
+          "categoria": "rg",
+          "pergunta": "Perdi meu RG antigo. Como faço para conseguir outra identidade?",
+          "resposta": "Procure o órgão de identificação civil do seu estado. Se ainda não tem a Carteira de Identidade Nacional (CIN), consulte como emitir a primeira CIN e quais documentos levar. Use Orientações por Estado para localizar o canal.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            },
+            {
+              "titulo": "Governo Digital — Carteira de Identidade Nacional",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/"
+            }
+          ]
+        },
+        {
+          "id": "rg_numero",
+          "categoria": "rg",
+          "pergunta": "A CIN terá o mesmo número do meu RG antigo?",
+          "resposta": "A CIN utiliza o CPF como número nacional de identificação. Não é preciso solicitar um CPF novo para obter a CIN.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Carteira de Identidade Nacional",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/"
+            },
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            }
+          ]
+        },
+        {
+          "id": "rg_outra_uf",
+          "categoria": "rg",
+          "pergunta": "Posso pedir a segunda via da CIN em outro estado?",
+          "resposta": "Sim. A segunda via pode ser solicitada a um órgão estadual ou distrital de identificação civil, mesmo fora do estado de nascimento ou residência. Verifique como agendar.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — CIN — Segunda via",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via"
+            }
+          ]
+        },
+        {
+          "id": "rg_certidao",
+          "categoria": "rg",
+          "pergunta": "Preciso da certidão para emitir a CIN?",
+          "resposta": "O Governo Digital orienta apresentar certidão de nascimento ou casamento atualizada. Consulte a unidade emissora para saber os requisitos específicos antes de sair de casa.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            }
+          ]
+        },
+        {
+          "id": "rg_custo",
+          "categoria": "rg",
+          "pergunta": "A primeira CIN é gratuita se perdi o RG antigo?",
+          "resposta": "A primeira emissão da CIN em papel é gratuita. Se você já teve uma CIN, poderá se tratar de segunda via, com regras de cobrança locais.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Carteira de Identidade Nacional",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/"
+            },
+            {
+              "titulo": "Governo Digital — CIN — Segunda via",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via"
+            }
+          ]
+        },
+        {
+          "id": "rg_validade",
+          "categoria": "rg",
+          "pergunta": "Meu RG antigo deixou de valer quando surgiu a CIN?",
+          "resposta": "Não automaticamente. A orientação federal prevê a transição até 2032. Se o documento estiver danificado ou não permitir identificar você, procure o órgão emissor.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Validade do RG antigo",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/identificacao-do-cidadao-e-carteira-de-identidade-nacional/perguntas-frequentes-sobre-a-cin/ate-quando-posso-ficar-com-a-minha-atual-identidade"
+            }
+          ]
+        },
+        {
+          "id": "rg_roubo",
+          "categoria": "rg",
+          "pergunta": "Roubaram minha CIN. Onde devo começar?",
+          "resposta": "Consulte o canal policial do local do fato para comunicar a ocorrência. Depois procure um órgão de identificação civil para saber como pedir outra via e quais comprovantes apresentar.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            },
+            {
+              "titulo": "Governo Digital — CIN — Segunda via",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via"
+            }
+          ]
+        },
+        {
+          "id": "cnh_perda",
+          "categoria": "cnh",
+          "pergunta": "Perdi a CNH física. Onde peço outra?",
+          "resposta": "Consulte o Detran responsável pelo seu registro de habilitação e procure o serviço de segunda via. Os requisitos e a forma de entrega dependem do estado. Enquanto isso, confira se sua CNH digital está disponível.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — CNH Digital",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico"
+            },
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — Consultar dados da habilitação",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito"
+            }
+          ]
+        },
+        {
+          "id": "cnh_app",
+          "categoria": "cnh",
+          "pergunta": "Qual aplicativo oficial mostra a CNH digital?",
+          "resposta": "O serviço da Senatran indica o aplicativo CNH do Brasil. Abra o link oficial para consultar requisitos e instalar a versão indicada para seu aparelho.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — CNH Digital",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "cnh_valor",
+          "categoria": "cnh",
+          "pergunta": "A CNH digital vale como a carteira física?",
+          "resposta": "Sim, quando apresentada na forma digital oficial. Uma captura de tela ou foto da carteira não equivale à apresentação da versão digital oficial.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — CNH Digital",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico"
+            },
+            {
+              "titulo": "Contran — Resolução 1.020/2025, art. 8º",
+              "url": "https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.020-de-1-de-dezembro-de-2025-674131330"
+            }
+          ]
+        },
+        {
+          "id": "cnh_historico",
+          "categoria": "cnh",
+          "pergunta": "Como consulto as CNHs que já foram emitidas em meu nome?",
+          "resposta": "Use a consulta de habilitação da Senatran. O serviço permite acessar informações do histórico de emissão e dos registros da habilitação, conforme os requisitos de acesso.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — Consultar dados da habilitação",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito"
+            }
+          ]
+        },
+        {
+          "id": "cnh_vencida",
+          "categoria": "cnh",
+          "pergunta": "Perdi uma CNH vencida. Devo pedir segunda via ou renovação?",
+          "resposta": "Consulte o Detran antes de pagar qualquer taxa. A segunda via e a renovação são procedimentos diferentes; a segunda via não deve ser tratada como renovação automática.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — Consultar dados da habilitação",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito"
+            },
+            {
+              "titulo": "Contran — Resolução 1.020/2025, art. 8º",
+              "url": "https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.020-de-1-de-dezembro-de-2025-674131330"
+            }
+          ]
+        },
+        {
+          "id": "cnh_porte",
+          "categoria": "cnh",
+          "pergunta": "Posso usar apenas uma foto da CNH para dirigir?",
+          "resposta": "Não conte com a foto. Use a CNH original ou a versão digital oficial. A dispensa de porte depende da possibilidade de verificação pelo agente de trânsito, conforme a legislação.",
+          "fontes": [
+            {
+              "titulo": "Contran — Resolução 1.020/2025, art. 8º",
+              "url": "https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.020-de-1-de-dezembro-de-2025-674131330"
+            },
+            {
+              "titulo": "Detran RR — Versão eletrônica da CNH",
+              "url": "https://www.detran.rr.gov.br/versao-eletronica-3/"
+            }
+          ]
+        },
+        {
+          "id": "cnh_qr",
+          "categoria": "cnh",
+          "pergunta": "Não consigo baixar a CNH digital. O que confiro?",
+          "resposta": "A página da Senatran informa os requisitos, incluindo CNH válida com QR Code e conta gov.br. Se não conseguir cumprir os requisitos, consulte o Detran.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — CNH Digital",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_perda",
+          "categoria": "passaporte",
+          "pergunta": "Perdi meu passaporte no Brasil. É obrigatório registrar BO?",
+          "resposta": "Segundo a Polícia Federal, na perda em território nacional basta comunicar o extravio por meio do formulário de ocorrência e entregá-lo a um posto de emissão. Consulte a orientação oficial.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_roubo",
+          "categoria": "passaporte",
+          "pergunta": "Meu passaporte foi roubado ou furtado no Brasil. O que faço?",
+          "resposta": "Registre o fato na Polícia Civil e guarde o boletim para apresentar quando solicitar outro passaporte. A Polícia Federal orienta como proceder.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_novo",
+          "categoria": "passaporte",
+          "pergunta": "Como solicito um novo passaporte depois de perder o anterior?",
+          "resposta": "Comunique a perda à Polícia Federal. Depois siga o procedimento de solicitação do novo documento, verificando documentação, pagamento e atendimento presencial.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            },
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_fora",
+          "categoria": "passaporte",
+          "pergunta": "Perdi o passaporte durante uma viagem internacional. Quem pode ajudar?",
+          "resposta": "Procure a representação brasileira responsável pela região onde você está. Ela orientará sobre a emissão de documento de viagem ou, quando aplicável, a autorização de retorno.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            },
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_agendamento",
+          "categoria": "passaporte",
+          "pergunta": "Posso solicitar passaporte em uma cidade diferente da minha?",
+          "resposta": "Sim. A Polícia Federal informa que a escolha do posto não depende do endereço residencial. Confira a disponibilidade e lembre que a entrega normalmente ocorre no posto onde foi atendido.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Comprovante de endereço",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-comprovante-de-endereco-preciso-apresentar"
+            },
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_extra",
+          "categoria": "passaporte",
+          "pergunta": "A perda do passaporte pode gerar taxa adicional?",
+          "resposta": "Pode haver cobrança adicional se o passaporte anterior ainda estiver válido e não for apresentado. Nos casos de furto ou roubo, apresente o boletim conforme orientação da Polícia Federal. Confira a tabela vigente antes de pagar.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            },
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "passaporte_endereco",
+          "categoria": "passaporte",
+          "pergunta": "Preciso de comprovante de residência para solicitar passaporte?",
+          "resposta": "A Polícia Federal informa que o endereço preenchido no formulário é declarado pelo solicitante, sem exigência de comprovação de residência para esse serviço.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Comprovante de endereço",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-comprovante-de-endereco-preciso-apresentar"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_perda",
+          "categoria": "titulo_eleitor",
+          "pergunta": "Perdi meu título de eleitor. Como tiro outra via?",
+          "resposta": "Acesse o Autoatendimento Eleitoral ou o aplicativo e-Título. Procure a opção de impressão do título e siga os passos de identificação indicados pelo TSE.",
+          "fontes": [
+            {
+              "titulo": "Tribunal Superior Eleitoral (TSE) — Autoatendimento Eleitoral",
+              "url": "https://www.tse.jus.br/servicos-eleitorais/titulo-eleitoral/autoatendimento-eleitoral"
+            },
+            {
+              "titulo": "TSE — Imprimir título eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/precisa-imprimir-seu-titulo-de-eleitor-faca-pela-internet-e-sem-sair-de-casa"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_numero",
+          "categoria": "titulo_eleitor",
+          "pergunta": "Não lembro o número do título. Como descubro?",
+          "resposta": "Use a consulta de título e local de votação do TSE. Ela permite pesquisar os dados da inscrição eleitoral a partir das informações solicitadas no serviço.",
+          "fontes": [
+            {
+              "titulo": "TSE — Consulta título e local de votação",
+              "url": "https://www.tse.jus.br/institucional/corregedoria-geral-eleitoral/sistemas-e-servicos-1/consulta-titulo-e-local-de-votacao"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_pdf",
+          "categoria": "titulo_eleitor",
+          "pergunta": "Posso baixar meu título de eleitor em PDF?",
+          "resposta": "Sim. O TSE disponibiliza a opção de imprimir ou salvar o documento pelo Autoatendimento Eleitoral ou pelo e-Título.",
+          "fontes": [
+            {
+              "titulo": "TSE — Imprimir título eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/precisa-imprimir-seu-titulo-de-eleitor-faca-pela-internet-e-sem-sair-de-casa"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_quitacao",
+          "categoria": "titulo_eleitor",
+          "pergunta": "O título impresso comprova que não tenho multas eleitorais?",
+          "resposta": "Não. A existência do título e a quitação de obrigações eleitorais são questões distintas. Consulte a situação eleitoral e emita a certidão de quitação quando disponível.",
+          "fontes": [
+            {
+              "titulo": "TSE — Carta de serviços ao eleitor",
+              "url": "https://www.tse.jus.br/servicos-eleitorais/servicos/carta-de-servicos-ao-eleitor"
+            },
+            {
+              "titulo": "TSE — Certidão de quitação eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Janeiro/eleitor-em-dia-veja-como-emitir-a-certidao-de-quitacao-eleitoral"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_custo",
+          "categoria": "titulo_eleitor",
+          "pergunta": "A segunda via impressa do título é gratuita?",
+          "resposta": "A Justiça Eleitoral oferece impressão do título sem cobrança pela emissão. Eventuais multas ou pendências eleitorais devem ser verificadas separadamente.",
+          "fontes": [
+            {
+              "titulo": "TSE — Imprimir título eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/precisa-imprimir-seu-titulo-de-eleitor-faca-pela-internet-e-sem-sair-de-casa"
+            },
+            {
+              "titulo": "TSE — Carta de serviços ao eleitor",
+              "url": "https://www.tse.jus.br/servicos-eleitorais/servicos/carta-de-servicos-ao-eleitor"
+            }
+          ]
+        },
+        {
+          "id": "titulo_eleitor_cartorio",
+          "categoria": "titulo_eleitor",
+          "pergunta": "Não consigo usar o e-Título. Posso procurar o cartório eleitoral?",
+          "resposta": "Sim. Consulte a carta de serviços e os canais de atendimento da Justiça Eleitoral. O cartório pode orientar sobre a impressão e regularização da inscrição.",
+          "fontes": [
+            {
+              "titulo": "TSE — Carta de serviços ao eleitor",
+              "url": "https://www.tse.jus.br/servicos-eleitorais/servicos/carta-de-servicos-ao-eleitor"
+            }
+          ]
+        },
+        {
+          "id": "cpf_perda",
+          "categoria": "cpf",
+          "pergunta": "Perdi meu cartão de CPF. Posso emitir outro?",
+          "resposta": "Você pode gerar novamente o comprovante de inscrição no CPF pelos canais da Receita Federal. O antigo cartão de plástico não é mais produzido.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Obter comprovante de CPF",
+              "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "cpf_numero",
+          "categoria": "cpf",
+          "pergunta": "Esqueci o número do meu CPF. O que devo fazer?",
+          "resposta": "Procure atendimento da Receita Federal, presencialmente ou por e-mail, conforme indicado no serviço oficial. Confira os documentos de identificação exigidos.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Obter comprovante de CPF",
+              "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
+            },
+            {
+              "titulo": "Receita Federal — Perguntas sobre CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cpf/assuntos-relacionados/perguntas-e-respostas"
+            }
+          ]
+        },
+        {
+          "id": "cpf_novo",
+          "categoria": "cpf",
+          "pergunta": "Se perder o CPF, recebo um número novo?",
+          "resposta": "Não. O número do CPF é único e definitivo. A recuperação do comprovante não cria uma nova inscrição.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            }
+          ]
+        },
+        {
+          "id": "cpf_cadastro",
+          "categoria": "cpf",
+          "pergunta": "Como vejo se meu CPF está regular?",
+          "resposta": "Use a consulta de situação cadastral no site da Receita Federal. A situação do cadastro não representa sua situação financeira nem uma consulta de dívidas.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Consultar situação cadastral do CPF",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas?id=13362&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "cpf_nome",
+          "categoria": "cpf",
+          "pergunta": "Posso descobrir o CPF de outra pessoa apenas pelo nome?",
+          "resposta": "A Receita Federal não oferece essa consulta pública. Se você tem representação legal ou procuração, consulte os requisitos para solicitar a informação.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Perguntas sobre CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cpf/assuntos-relacionados/perguntas-e-respostas"
+            }
+          ]
+        },
+        {
+          "id": "cpf_digital",
+          "categoria": "cpf",
+          "pergunta": "O comprovante de CPF impresso tem validade?",
+          "resposta": "A Receita Federal reconhece o comprovante impresso e a versão digital dos aplicativos oficiais. Não é necessário possuir o antigo cartão plástico.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Obter comprovante de CPF",
+              "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "cpf_fraude",
+          "categoria": "cpf",
+          "pergunta": "Suspeito que alguém esteja usando meu CPF. Emitir outro comprovante resolve?",
+          "resposta": "Não. Reimprimir o comprovante não altera o número nem impede uso indevido. Comunique a suspeita às instituições envolvidas e consulte os canais policiais e da Receita Federal.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Perguntas sobre CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/cadastros/cpf/assuntos-relacionados/perguntas-e-respostas"
+            },
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_perda",
+          "categoria": "carteira_trabalho",
+          "pergunta": "Perdi minha carteira de trabalho de papel. Existe versão digital?",
+          "resposta": "Sim. A Carteira de Trabalho Digital permite consultar os registros disponíveis. Acesse o serviço oficial do Ministério do Trabalho com sua conta gov.br.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho e Emprego — Carteira de Trabalho Digital",
+              "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho?id=2523&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_antiga",
+          "categoria": "carteira_trabalho",
+          "pergunta": "Encontrei a carteira de trabalho antiga. Posso descartá-la?",
+          "resposta": "Não é recomendado. Guarde o documento antigo, pois ele pode ser importante para comprovar vínculos e períodos de trabalho anteriores.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho — Perguntas sobre a Carteira de Trabalho Digital",
+              "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/carteira-de-trabalho/perguntas-frequentes-carteira-de-trabalho-digital"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_cpf",
+          "categoria": "carteira_trabalho",
+          "pergunta": "Qual número uso na Carteira de Trabalho Digital?",
+          "resposta": "A identificação da CTPS Digital utiliza o CPF. Para contratação, na maioria das situações basta informar o CPF ao empregador.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho — Perguntas sobre a Carteira de Trabalho Digital",
+              "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/carteira-de-trabalho/perguntas-frequentes-carteira-de-trabalho-digital"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_identidade",
+          "categoria": "carteira_trabalho",
+          "pergunta": "A Carteira de Trabalho Digital substitui meu RG?",
+          "resposta": "Não. A versão digital serve para comprovação e acompanhamento de vínculos trabalhistas, não como documento geral de identificação.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho — Perguntas sobre a Carteira de Trabalho Digital",
+              "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/carteira-de-trabalho/perguntas-frequentes-carteira-de-trabalho-digital"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_vinculos",
+          "categoria": "carteira_trabalho",
+          "pergunta": "Meus empregos antigos não aparecem na carteira digital. Onde posso conferir?",
+          "resposta": "Consulte também o extrato CNIS no Meu INSS e guarde os documentos antigos que possuir. Se os registros estiverem incompletos ou divergentes, procure orientação pelos canais responsáveis.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho — Perguntas sobre a Carteira de Trabalho Digital",
+              "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/carteira-de-trabalho/perguntas-frequentes-carteira-de-trabalho-digital"
+            },
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "carteira_trabalho_sem_senha",
+          "categoria": "carteira_trabalho",
+          "pergunta": "Não lembro a senha para entrar na Carteira de Trabalho Digital. O que faço?",
+          "resposta": "Recupere o acesso à conta gov.br seguindo a orientação oficial. Caso não consiga, procure o atendimento da plataforma.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Recuperar acesso à conta gov.br",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/"
+            },
+            {
+              "titulo": "Governo Digital — Atendimento da conta gov.br",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-atendimento-conta-gov.br?id=13841&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_nascimento",
+          "categoria": "certidoes",
+          "pergunta": "Perdi minha certidão de nascimento. Onde solicito outra?",
+          "resposta": "Procure o cartório de registro civil onde o nascimento foi registrado ou acesse o Portal do Registro Civil. Confira os dados necessários para localizar o registro.",
+          "fontes": [
+            {
+              "titulo": "Portal do Registro Civil (ON-RCPN) — Certidões de nascimento, casamento e óbito",
+              "url": "https://registrocivil.org.br/"
+            },
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_casamento",
+          "categoria": "certidoes",
+          "pergunta": "Como recupero a certidão de casamento?",
+          "resposta": "Solicite outra via ao registro civil. Informe os dados que permitam localizar o casamento e confirme custos, formato disponível e prazo.",
+          "fontes": [
+            {
+              "titulo": "Portal do Registro Civil (ON-RCPN) — Certidões de nascimento, casamento e óbito",
+              "url": "https://registrocivil.org.br/"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_obito",
+          "categoria": "certidoes",
+          "pergunta": "Perdi a certidão de óbito de um familiar. Posso pedir outra?",
+          "resposta": "O registro civil disponibiliza solicitação de outra via de certidão de óbito, inclusive pela internet. Consulte os requisitos do pedido e identifique o registro correto.",
+          "fontes": [
+            {
+              "titulo": "Portal do Registro Civil (ON-RCPN) — Certidões de nascimento, casamento e óbito",
+              "url": "https://registrocivil.org.br/"
+            },
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_formato",
+          "categoria": "certidoes",
+          "pergunta": "Posso receber uma certidão de nascimento digital?",
+          "resposta": "Sim. O CNJ informa que o portal disponibiliza pedidos de certidões em formato físico ou eletrônico. Confirme qual formato o órgão que receberá o documento aceita.",
+          "fontes": [
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_custo",
+          "categoria": "certidoes",
+          "pergunta": "Todas as segundas vias de certidões são gratuitas?",
+          "resposta": "Não presuma gratuidade. Os valores de emissão podem seguir as tabelas estaduais. Consulte o cartório sobre o preço e eventuais hipóteses de isenção aplicáveis.",
+          "fontes": [
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "certidoes_cpf",
+          "categoria": "certidoes",
+          "pergunta": "O cartório pode cobrar uma taxa separada só para registrar o CPF na segunda via?",
+          "resposta": "O CNJ orienta que o registro do CPF na segunda via de certidões civis não deve gerar cobrança própria. Isso não significa que toda a emissão da certidão seja gratuita.",
+          "fontes": [
+            {
+              "titulo": "CNJ — Registro do CPF em segunda via de certidão",
+              "url": "https://www.cnj.jus.br/registro-do-cpf-em-segunda-via-de-documentos-civis-e-gratuito-reforca-cnj/"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_perda",
+          "categoria": "cartao_sus",
+          "pergunta": "Perdi meu cartão do SUS. Como encontro meu número?",
+          "resposta": "Entre no Meu SUS Digital e acesse o perfil. Selecione o ícone do cartão e consulte o número do CNS apresentado na tela.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Localizar o número do Cartão Nacional de Saúde",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao/10-onde-encontro-o-numero"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_novo",
+          "categoria": "cartao_sus",
+          "pergunta": "Consigo emitir um novo cartão do SUS pelo aplicativo Meu SUS Digital?",
+          "resposta": "O aplicativo permite consultar o cartão cadastrado, mas a emissão de um novo CNS é realizada presencialmente em estabelecimento de saúde.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital — orientações oficiais",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_cadastro",
+          "categoria": "cartao_sus",
+          "pergunta": "Meu nome está errado no cartão do SUS. Onde corrijo?",
+          "resposta": "Procure um estabelecimento de saúde para obter orientação sobre a atualização cadastral e leve os documentos solicitados. O Meu SUS Digital apresenta os dados recebidos do cadastro nacional.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital — orientações oficiais",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_web",
+          "categoria": "cartao_sus",
+          "pergunta": "Posso consultar o Meu SUS Digital sem instalar o aplicativo?",
+          "resposta": "Existe acesso pela internet. Utilize o serviço oficial e entre com sua conta gov.br; caso não consiga, consulte o suporte ou uma unidade de saúde.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital",
+              "url": "https://meususdigital.saude.gov.br/login"
+            },
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital — orientações oficiais",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_varios",
+          "categoria": "cartao_sus",
+          "pergunta": "O sistema mostrou mais de um número de CNS. O que faço?",
+          "resposta": "O Ministério da Saúde informa que podem existir múltiplos registros. Procure uma unidade de saúde para conferir o cadastro e evitar usar um número incorreto.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital — orientações oficiais",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao"
+            }
+          ]
+        },
+        {
+          "id": "cartao_sus_qr",
+          "categoria": "cartao_sus",
+          "pergunta": "Onde vejo o QR Code do meu cartão do SUS?",
+          "resposta": "Abra o cartão a partir do perfil no Meu SUS Digital e consulte o verso do cartão exibido na tela.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Saúde — Localizar o número do Cartão Nacional de Saúde",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao/10-onde-encontro-o-numero"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_numero",
+          "categoria": "pis_pasep",
+          "pergunta": "Como descubro meu número do PIS ou NIS?",
+          "resposta": "A CAIXA informa que disponibiliza consulta ao NIS/PIS por seus canais oficiais. Também é possível conferir os dados disponíveis no Meu INSS, na área de cadastro.",
+          "fontes": [
+            {
+              "titulo": "CAIXA — Cadastro NIS",
+              "url": "https://www.caixa.gov.br/servicos/nis/Paginas/default.aspx"
+            },
+            {
+              "titulo": "Governo do Acre — Consulta NIT/CNIS/PIS/PASEP",
+              "url": "https://www.ac.gov.br/servico/consulta-do-numero-do-nitcnispispasep"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_pasep",
+          "categoria": "pis_pasep",
+          "pergunta": "Trabalho no serviço público. Onde atualizo minha inscrição PASEP?",
+          "resposta": "Quando a inscrição está vinculada à administração pública, o eSocial orienta procurar o Banco do Brasil para a gestão do cadastro PASEP. Confirme também com seu órgão empregador.",
+          "fontes": [
+            {
+              "titulo": "eSocial — Perguntas frequentes, atualização PASEP",
+              "url": "https://www.gov.br/esocial/pt-br/empresas/perguntas-frequentes/perguntas-frequentes-producao-empresas-e-ambiente-de-testes/"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_abono",
+          "categoria": "pis_pasep",
+          "pergunta": "Perder o comprovante do PIS significa perder o abono salarial?",
+          "resposta": "Não confunda o comprovante do cadastro com o direito ao benefício. Consulte os requisitos e a situação do abono pelos canais do Ministério do Trabalho.",
+          "fontes": [
+            {
+              "titulo": "Ministério do Trabalho e Emprego — PIS / PASEP — Abono salarial",
+              "url": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial?id=9038&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_cartao",
+          "categoria": "pis_pasep",
+          "pergunta": "Perdi o comprovante de inscrição do NIS. Consigo outra via?",
+          "resposta": "A CAIXA informa que a segunda via pode ser solicitada em agência mediante identificação do trabalhador. Consulte também as opções digitais disponíveis.",
+          "fontes": [
+            {
+              "titulo": "CAIXA — Cadastro NIS",
+              "url": "https://www.caixa.gov.br/servicos/nis/Paginas/default.aspx"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_cnis",
+          "categoria": "pis_pasep",
+          "pergunta": "Consigo conferir meus números de cadastro pelo Meu INSS?",
+          "resposta": "O serviço de consulta de cadastro indica acessar Meu Cadastro no Meu INSS e verificar os números disponíveis. Use sua conta gov.br.",
+          "fontes": [
+            {
+              "titulo": "Governo do Acre — Consulta NIT/CNIS/PIS/PASEP",
+              "url": "https://www.ac.gov.br/servico/consulta-do-numero-do-nitcnispispasep"
+            }
+          ]
+        },
+        {
+          "id": "pis_pasep_extrato",
+          "categoria": "pis_pasep",
+          "pergunta": "O extrato CNIS e o abono salarial são a mesma coisa?",
+          "resposta": "Não. O CNIS reúne registros de vínculos, remunerações e contribuições. O abono salarial é um benefício com requisitos próprios.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            },
+            {
+              "titulo": "Ministério do Trabalho e Emprego — PIS / PASEP — Abono salarial",
+              "url": "https://www.gov.br/pt-br/servicos/receber-o-abono-salarial?id=9038&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_estado",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "Como encontro o local para recuperar meu documento?",
+          "resposta": "Abra Orientações por Estado, escolha a unidade federativa e consulte o serviço correspondente. Para serviços federais, utilize Serviços Online. Confirme o endereço e o horário no órgão responsável.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            },
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_senha",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "Esqueci minha senha gov.br. Onde recupero?",
+          "resposta": "Acesse a orientação oficial de recuperação de senha e escolha um método disponível para sua conta. Nunca informe códigos ou senha ao Sem Documentos.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Recuperar acesso à conta gov.br",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_sem_internet",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "Não consigo utilizar serviços pela internet. Existe atendimento presencial?",
+          "resposta": "O Balcão GOV.BR oferece apoio presencial em unidades credenciadas para uso da conta e dos serviços digitais. Confira se existe uma unidade próxima.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Atendimento presencial",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/atendimento-presencial/atendimento-presencial"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_erro",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "O serviço de recuperação de conta gov.br não resolveu meu problema. Onde peço ajuda?",
+          "resposta": "Use o atendimento oficial da conta gov.br, informe apenas o solicitado pelo serviço e acompanhe a resposta.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Atendimento da conta gov.br",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-atendimento-conta-gov.br?id=13841&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_agendar",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "Agendar a emissão do passaporte é feito antes ou depois do pagamento?",
+          "resposta": "A orientação oficial é solicitar o passaporte, realizar o pagamento e, após a compensação, agendar o atendimento. Consulte o serviço para conferir as etapas atuais.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "agendamento_atendimento_confirmar",
+          "categoria": "agendamento_atendimento",
+          "pergunta": "O aplicativo Sem Documentos agenda atendimentos por mim?",
+          "resposta": "Não. Ele reúne orientações e links. O agendamento deve ser realizado no canal oficial do órgão correspondente.",
+          "fontes": []
+        },
+        {
+          "id": "boletim_ocorrencia_online",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "Posso registrar a perda de documentos pela internet?",
+          "resposta": "Consulte a delegacia virtual competente. O sistema federal DEVIR atende apenas estados participantes e tipos de ocorrência aceitos. Se necessário, procure a Polícia Civil presencialmente.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "boletim_ocorrencia_estado",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "Qual estado devo escolher para registrar o boletim de ocorrência?",
+          "resposta": "No DEVIR, selecione o estado onde o fato aconteceu, não necessariamente aquele em que você mora. Se o estado não aderiu ao sistema federal, procure seu canal estadual.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "boletim_ocorrencia_sem_opcao",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "Não encontrei meu tipo de ocorrência na delegacia virtual. O que faço?",
+          "resposta": "Procure a Polícia Civil responsável pelo local do fato. Não escolha uma categoria incorreta apenas para conseguir finalizar o formulário.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "boletim_ocorrencia_passaporte",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "O BO é necessário quando furtam meu passaporte no Brasil?",
+          "resposta": "Sim. A Polícia Federal orienta registrar o furto ou roubo junto à Polícia Civil e apresentar o boletim ao solicitar um novo passaporte.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            }
+          ]
+        },
+        {
+          "id": "boletim_ocorrencia_seguranca",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "O Sem Documentos pode registrar um boletim diretamente?",
+          "resposta": "Não. Abra o serviço oficial indicado e siga as exigências do órgão policial. O aplicativo não envia boletins nem coleta informações do ocorrido.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "boletim_ocorrencia_segunda",
+          "categoria": "boletim_ocorrencia",
+          "pergunta": "Registrar um BO já emite a segunda via do meu documento?",
+          "resposta": "Não. O registro comunica o fato à autoridade policial. Para recuperar cada documento, procure também o respectivo órgão emissor.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            },
+            {
+              "titulo": "Governo Digital — CIN — Segunda via",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_primeiro",
+          "categoria": "perdi_tudo",
+          "pergunta": "Perdi a carteira com todos os documentos. Por onde começo?",
+          "resposta": "Se estiver em segurança, faça uma lista do que perdeu, bloqueie cartões e meios de pagamento pelos canais do banco e consulte o registro da ocorrência. Use Perdi Tudo! para organizar as próximas providências.",
+          "fontes": [
+            {
+              "titulo": "Banco Central — Glossário de cidadania financeira",
+              "url": "https://www.bcb.gov.br/pre/pef/port/glossario_cidadania_financeira.pdf#page=11"
+            },
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_celular",
+          "categoria": "perdi_tudo",
+          "pergunta": "Roubaram minha carteira e meu celular. Como protejo o aparelho?",
+          "resposta": "Acesse as orientações do Celular Seguro e confira as opções de alerta aplicáveis. Entre em contato com a operadora e com os bancos pelos canais oficiais. Não tente recuperar o aparelho por conta própria se houver risco.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Celular Seguro",
+              "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/emitir-alerta/"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_banco",
+          "categoria": "perdi_tudo",
+          "pergunta": "Devo esperar a segunda via do documento para bloquear meus cartões?",
+          "resposta": "Não espere. Solicite o bloqueio imediatamente pelo canal oficial da instituição financeira. Depois organize a recuperação dos documentos.",
+          "fontes": [
+            {
+              "titulo": "Banco Central — Glossário de cidadania financeira",
+              "url": "https://www.bcb.gov.br/pre/pef/port/glossario_cidadania_financeira.pdf#page=11"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_conta",
+          "categoria": "perdi_tudo",
+          "pergunta": "Perdi também acesso ao telefone usado no gov.br. O que faço?",
+          "resposta": "Siga os métodos alternativos de recuperação disponíveis no portal gov.br. Se precisar, procure o atendimento oficial ou uma unidade do Balcão GOV.BR.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Recuperar acesso à conta gov.br",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/duvidas-na-conta-gov.br/recuperar-senha-da-conta-gov.br/recuperar-senha-da-conta-gov.br/"
+            },
+            {
+              "titulo": "Governo Digital — Atendimento presencial",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/atendimento-presencial/atendimento-presencial"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_ordem",
+          "categoria": "perdi_tudo",
+          "pergunta": "Qual documento recupero primeiro se perdi todos?",
+          "resposta": "Não há uma ordem obrigatória para todos os casos. Priorize sua segurança e acesso às contas; depois verifique CPF, identidade e certidão, considerando o que os órgãos exigem e suas necessidades urgentes.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            },
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            }
+          ]
+        },
+        {
+          "id": "perdi_tudo_alerta",
+          "categoria": "perdi_tudo",
+          "pergunta": "Uma pessoa de confiança pode emitir alerta no Celular Seguro?",
+          "resposta": "O programa permite que uma pessoa de confiança previamente indicada emita o alerta. Consulte as condições oficiais e entenda as consequências da opção de bloqueio antes de confirmar.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Celular Seguro",
+              "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/emitir-alerta/"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_cin",
+          "categoria": "menores_idade",
+          "pergunta": "Uma criança pode ter Carteira de Identidade Nacional?",
+          "resposta": "Sim. Menores de 18 anos podem obter a CIN. Consulte a documentação necessária e as exigências sobre responsável junto ao órgão de identificação.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Dúvidas frequentes sobre a CIN",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_cpf",
+          "categoria": "menores_idade",
+          "pergunta": "Existe idade mínima para ter CPF?",
+          "resposta": "Não. A Receita Federal informa que não existe idade mínima para inscrição no CPF.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_perda",
+          "categoria": "menores_idade",
+          "pergunta": "Perdi a certidão de nascimento do meu filho. Onde peço outra?",
+          "resposta": "Procure o registro civil onde foi feito o registro ou use o portal autorizado para solicitar uma segunda via. Confira os requisitos do pedido.",
+          "fontes": [
+            {
+              "titulo": "Portal do Registro Civil (ON-RCPN) — Certidões de nascimento, casamento e óbito",
+              "url": "https://registrocivil.org.br/"
+            },
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_passaporte",
+          "categoria": "menores_idade",
+          "pergunta": "Meu filho precisa estar presente para emitir passaporte?",
+          "resposta": "Sim. A Polícia Federal exige a presença do menor, mesmo bebê, no atendimento de solicitação. Observe as regras de acompanhamento e autorização.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Autorização de passaporte para menor",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-autorizacao-para-menor-informacoes-e"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_autorizacao",
+          "categoria": "menores_idade",
+          "pergunta": "Posso pedir um passaporte para meu filho sem verificar a autorização do outro responsável?",
+          "resposta": "Confira previamente as regras de autorização e as situações especiais indicadas pela Polícia Federal. A presença ou autorização exigida depende da condição legal dos responsáveis.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Autorização de passaporte para menor",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-autorizacao-para-menor-informacoes-e"
+            }
+          ]
+        },
+        {
+          "id": "menores_idade_validade",
+          "categoria": "menores_idade",
+          "pergunta": "A CIN da criança tem a mesma validade da CIN de um adulto?",
+          "resposta": "Não. Os prazos variam por idade conforme a regra federal. Consulte a data do documento e a tabela oficial antes de solicitar renovação.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Validade da CIN",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/a-nova-carteira-de-identidade"
+            }
+          ]
+        },
+        {
+          "id": "idosos_prioridade",
+          "categoria": "idosos",
+          "pergunta": "A partir de qual idade tenho atendimento prioritário?",
+          "resposta": "A Lei 10.048 prevê prioridade para pessoas idosas a partir de 60 anos, nos termos da lei. Confirme também como funciona a fila ou agendamento do atendimento escolhido.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 10.048, atendimento prioritário",
+              "url": "https://planalto.gov.br/ccivil_03/leis/l10048.htm"
+            }
+          ]
+        },
+        {
+          "id": "idosos_sem_celular",
+          "categoria": "idosos",
+          "pergunta": "Não tenho celular. Alguém pode me orientar com a conta gov.br?",
+          "resposta": "Procure uma unidade do Balcão GOV.BR credenciada para receber apoio presencial. Não entregue sua senha a desconhecidos.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Atendimento presencial",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/atendimento-presencial/atendimento-presencial"
+            }
+          ]
+        },
+        {
+          "id": "idosos_rg",
+          "categoria": "idosos",
+          "pergunta": "Sou idoso e perdi meu RG antigo. Posso solicitar a CIN?",
+          "resposta": "Sim. Consulte o órgão estadual ou distrital de identificação e confira os documentos e forma de atendimento para solicitar a CIN.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            }
+          ]
+        },
+        {
+          "id": "idosos_validade",
+          "categoria": "idosos",
+          "pergunta": "Como descubro se minha CIN tem validade indeterminada?",
+          "resposta": "Consulte a data e os dados do documento, além das regras de validade por idade divulgadas pelo Governo Digital. Em caso de dúvida, fale com o órgão emissor.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Validade da CIN",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/a-nova-carteira-de-identidade"
+            }
+          ]
+        },
+        {
+          "id": "idosos_acompanhante",
+          "categoria": "idosos",
+          "pergunta": "Meu acompanhante pode ficar comigo durante o atendimento prioritário?",
+          "resposta": "A lei prevê atendimento conjunto e acessório dos acompanhantes ou atendentes pessoais dos titulares da prioridade. Confirme as condições da unidade que irá atender você.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 10.048, atendimento prioritário",
+              "url": "https://planalto.gov.br/ccivil_03/leis/l10048.htm"
+            }
+          ]
+        },
+        {
+          "id": "idosos_inss",
+          "categoria": "idosos",
+          "pergunta": "Perdi os documentos com meus vínculos de trabalho. Como consulto pelo INSS?",
+          "resposta": "Use o extrato CNIS no Meu INSS. Caso precise de suporte para o serviço, consulte a central 135 indicada pelo INSS.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_prioridade",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Pessoa com deficiência tem atendimento prioritário para recuperar documentos?",
+          "resposta": "Sim, nos termos da Lei 10.048. Consulte como o órgão organiza agendamento, atendimento prioritário e recursos de acessibilidade.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 10.048, atendimento prioritário",
+              "url": "https://planalto.gov.br/ccivil_03/leis/l10048.htm"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_acompanhante",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Posso ser acompanhado por um atendente pessoal?",
+          "resposta": "A lei prevê atendimento conjunto e acessório ao titular da prioridade. Verifique com a unidade os procedimentos de acompanhamento.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 10.048, atendimento prioritário",
+              "url": "https://planalto.gov.br/ccivil_03/leis/l10048.htm"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_mobilidade",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Tenho dificuldade de locomoção. Como evito uma ida desnecessária ao órgão?",
+          "resposta": "Confira antes os documentos, a necessidade de atendimento presencial e as opções acessíveis pelo canal do órgão emissor. Não presuma que todos oferecem serviço domiciliar.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            },
+            {
+              "titulo": "Governo Digital — Atendimento presencial",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/atendimento-presencial/atendimento-presencial"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_conta",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Tenho dificuldade com o acesso digital. Onde posso pedir ajuda?",
+          "resposta": "O Balcão GOV.BR oferece auxílio presencial nas unidades parceiras. Verifique o local e solicite as adaptações de que necessita.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Atendimento presencial",
+              "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/atendimento-gov.br/atendimento-presencial/atendimento-presencial"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_cin",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Onde solicito informações acessíveis sobre a emissão da CIN?",
+          "resposta": "Consulte as orientações do Governo Digital e o órgão de identificação da sua unidade federativa. Pergunte sobre atendimento acessível e recursos disponíveis.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — RG / CIN — Onde emitir",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras"
+            },
+            {
+              "titulo": "Governo Digital — Dúvidas frequentes sobre a CIN",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/"
+            }
+          ]
+        },
+        {
+          "id": "pessoa_deficiencia_autismo",
+          "categoria": "pessoa_deficiencia",
+          "pergunta": "Pessoas com transtorno do espectro autista têm prioridade de atendimento?",
+          "resposta": "Sim. A Lei 10.048 inclui expressamente pessoas com transtorno do espectro autista entre os titulares de atendimento prioritário.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 10.048, atendimento prioritário",
+              "url": "https://planalto.gov.br/ccivil_03/leis/l10048.htm"
+            }
+          ]
+        },
+        {
+          "id": "exterior_passaporte",
+          "categoria": "exterior",
+          "pergunta": "Estou fora do Brasil e perdi meu passaporte. Quem devo procurar?",
+          "resposta": "Procure a representação consular ou diplomática brasileira responsável pelo local onde está. Ela indicará os procedimentos para obter um documento de viagem.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            },
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "exterior_arb",
+          "categoria": "exterior",
+          "pergunta": "O que é a Autorização de Retorno ao Brasil?",
+          "resposta": "É um documento consular para quem precisa regressar ao Brasil e não preenche as condições para receber passaporte, conforme análise do posto consular.",
+          "fontes": [
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "exterior_arb_custo",
+          "categoria": "exterior",
+          "pergunta": "A Autorização de Retorno ao Brasil é cobrada?",
+          "resposta": "O serviço oficial indica que a emissão da ARB é gratuita. Confira os requisitos e a forma de atendimento do posto consular.",
+          "fontes": [
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "exterior_arb_presenca",
+          "categoria": "exterior",
+          "pergunta": "Posso solicitar a ARB sem comparecer ao consulado?",
+          "resposta": "O serviço informa que a presença perante a autoridade consular é obrigatória. Confirme se é necessário marcar horário antes.",
+          "fontes": [
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "exterior_cpf",
+          "categoria": "exterior",
+          "pergunta": "Posso ter CPF mesmo morando no exterior?",
+          "resposta": "Sim. A Receita Federal informa que a inscrição é possível para brasileiros e estrangeiros que residam dentro ou fora do Brasil. Consulte os canais apropriados.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            }
+          ]
+        },
+        {
+          "id": "exterior_volta",
+          "categoria": "exterior",
+          "pergunta": "A ARB é um substituto permanente do passaporte?",
+          "resposta": "Não. A ARB destina-se ao regresso ao Brasil e é recolhida na chegada pelas autoridades de controle migratório. Consulte o consulado se pretende viajar para outro país.",
+          "fontes": [
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_perda",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "Perdi meu comprovante de endereço. O que posso apresentar?",
+          "resposta": "Antes de pedir segunda via de uma conta, verifique quais documentos o órgão aceita e a data exigida. Se não houver comprovante em seu nome, pergunte sobre alternativas.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 7.115, declaração de residência",
+              "url": "https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-por-assunto-OLD/acesso-a-justica-e-processo-judicial/direito-processual/lei-no-7-115-de-29-de-agosto-de-1983"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_passaporte",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "A Polícia Federal exige conta de água ou luz para emitir passaporte?",
+          "resposta": "Não para comprovar o endereço no serviço de passaporte. O endereço é declarado no formulário, segundo a orientação da Polícia Federal.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Comprovante de endereço",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-comprovante-de-endereco-preciso-apresentar"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_declaracao",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "Posso usar uma declaração de residência?",
+          "resposta": "A Lei 7.115 prevê presunção de veracidade da declaração de residência assinada pelo interessado ou representante autorizado, sob responsabilidade legal. Confirme a forma aceita pelo serviço específico.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 7.115, declaração de residência",
+              "url": "https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-por-assunto-OLD/acesso-a-justica-e-processo-judicial/direito-processual/lei-no-7-115-de-29-de-agosto-de-1983"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_terceiro",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "Moro com parentes e as contas estão no nome deles. Como comprovo meu endereço?",
+          "resposta": "Consulte previamente o órgão para saber se aceita declaração de residência, conta de terceiro ou outros documentos. Utilize apenas informações verdadeiras.",
+          "fontes": [
+            {
+              "titulo": "Planalto — Lei 7.115, declaração de residência",
+              "url": "https://www4.planalto.gov.br/legislacao/portal-legis/legislacao-por-assunto-OLD/acesso-a-justica-e-processo-judicial/direito-processual/lei-no-7-115-de-29-de-agosto-de-1983"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_mudanca",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "Mudei de endereço. Preciso procurar todos os órgãos de uma vez?",
+          "resposta": "Verifique quais cadastros precisam ser atualizados e os canais próprios de cada órgão. A recuperação de um documento não atualiza automaticamente todos os cadastros.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Meu CPF",
+              "url": "https://www.gov.br/receitafederal/pt-br/assuntos/meu-cpf/cpf"
+            },
+            {
+              "titulo": "Ministério da Saúde — Meu SUS Digital — orientações oficiais",
+              "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao"
+            }
+          ]
+        },
+        {
+          "id": "endereco_comprovantes_cidade",
+          "categoria": "endereco_comprovantes",
+          "pergunta": "Posso escolher um posto de passaporte que não fica na minha cidade?",
+          "resposta": "Sim. A escolha do posto de atendimento da Polícia Federal não está condicionada ao endereço residencial declarado.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Comprovante de endereço",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/documentacao/documentacao-comprovante-de-endereco-preciso-apresentar"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_cin",
+          "categoria": "taxas_custos",
+          "pergunta": "A primeira emissão da CIN em papel custa alguma coisa?",
+          "resposta": "A primeira emissão em papel é gratuita, conforme orientação federal. Se já possuiu uma CIN e precisa de outra, consulte a cobrança estadual.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Carteira de Identidade Nacional",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_certidao",
+          "categoria": "taxas_custos",
+          "pergunta": "Quanto custa uma segunda via da certidão de nascimento?",
+          "resposta": "O valor pode variar conforme a unidade federativa e o formato escolhido. Consulte o cartório ou portal de registro civil antes de finalizar o pedido.",
+          "fontes": [
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_cpf",
+          "categoria": "taxas_custos",
+          "pergunta": "Preciso pagar para recuperar o comprovante de CPF pela Receita Federal?",
+          "resposta": "A emissão do comprovante pelo serviço oficial é gratuita. Não confunda com cobranças de outros intermediários ou outros tipos de serviços cadastrais.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Obter comprovante de CPF",
+              "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_titulo",
+          "categoria": "taxas_custos",
+          "pergunta": "Preciso pagar para imprimir o título de eleitor?",
+          "resposta": "A impressão disponibilizada pelo TSE é gratuita. Consulte separadamente eventuais multas ou pendências eleitorais.",
+          "fontes": [
+            {
+              "titulo": "TSE — Imprimir título eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2024/Fevereiro/precisa-imprimir-seu-titulo-de-eleitor-faca-pela-internet-e-sem-sair-de-casa"
+            },
+            {
+              "titulo": "TSE — Carta de serviços ao eleitor",
+              "url": "https://www.tse.jus.br/servicos-eleitorais/servicos/carta-de-servicos-ao-eleitor"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_passaporte",
+          "categoria": "taxas_custos",
+          "pergunta": "Por que a recuperação de um passaporte pode ter taxa diferente?",
+          "resposta": "A Polícia Federal distingue situações como ausência de passaporte anterior válido, perda, roubo ou furto. Consulte a regra de cobrança vigente e apresente os comprovantes pertinentes.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Passaporte perdido, furtado ou roubado",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/passaporte/ajuda/duvidas_/caderneta/caderneta-perda-roubo-furto-etc"
+            },
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "taxas_custos_arb",
+          "categoria": "taxas_custos",
+          "pergunta": "Quanto custa a Autorização de Retorno ao Brasil?",
+          "resposta": "A emissão consular da ARB não tem custo, segundo o serviço oficial. Verifique primeiro se você se enquadra nos requisitos.",
+          "fontes": [
+            {
+              "titulo": "Ministério das Relações Exteriores — Autorização de Retorno ao Brasil",
+              "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_rg",
+          "categoria": "prazos_validade",
+          "pergunta": "Até quando o RG antigo pode ser usado?",
+          "resposta": "A orientação federal estabelece a transição para a CIN até 2032. Consulte a página oficial para verificar a regra aplicável ao seu documento.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Validade do RG antigo",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/identificacao-do-cidadao-e-carteira-de-identidade-nacional/perguntas-frequentes-sobre-a-cin/ate-quando-posso-ficar-com-a-minha-atual-identidade"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_cin",
+          "categoria": "prazos_validade",
+          "pergunta": "A CIN tem prazo de validade?",
+          "resposta": "Sim. A validade é definida de acordo com a idade do titular, conforme orientação do Governo Digital. Consulte o prazo indicado no documento e a regra oficial.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — Validade da CIN",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/a-nova-carteira-de-identidade"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_cnh",
+          "categoria": "prazos_validade",
+          "pergunta": "Uma CNH vencida ainda serve como identificação?",
+          "resposta": "A Resolução Contran 1.020/2025 distingue a validade para dirigir do uso como documento de identidade, ressalvada a baixa definitiva. Consulte as regras de apresentação do documento.",
+          "fontes": [
+            {
+              "titulo": "Contran — Resolução 1.020/2025, art. 8º",
+              "url": "https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.020-de-1-de-dezembro-de-2025-674131330"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_prazo",
+          "categoria": "prazos_validade",
+          "pergunta": "Em quanto tempo recebo uma segunda via da identidade?",
+          "resposta": "O prazo depende do órgão emissor, do tipo de atendimento e da disponibilidade do serviço. Consulte o canal estadual antes de agendar, especialmente se houver urgência.",
+          "fontes": [
+            {
+              "titulo": "Governo Digital — CIN — Segunda via",
+              "url": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-posso-requerer-a-segunda-via"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_passaporte",
+          "categoria": "prazos_validade",
+          "pergunta": "Posso buscar o passaporte em qualquer posto depois de pronto?",
+          "resposta": "A entrega é realizada no posto escolhido no atendimento. Confira o prazo para retirar o documento, pois a não retirada no prazo informado pode acarretar cancelamento.",
+          "fontes": [
+            {
+              "titulo": "Polícia Federal — Solicitar passaporte",
+              "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro"
+            }
+          ]
+        },
+        {
+          "id": "prazos_validade_certidao",
+          "categoria": "prazos_validade",
+          "pergunta": "Existe um prazo único para entregar todas as certidões?",
+          "resposta": "Não conte com um prazo único. Consulte o cartório ou o portal para verificar a previsão do pedido e a modalidade de entrega escolhida.",
+          "fontes": [
+            {
+              "titulo": "Portal do Registro Civil (ON-RCPN) — Certidões de nascimento, casamento e óbito",
+              "url": "https://registrocivil.org.br/"
+            },
+            {
+              "titulo": "CNJ — Segunda via de certidões pela internet",
+              "url": "https://www.cnj.jus.br/2a-via-de-certidoes-de-nascimento-e-de-obito-podem-ser-solicitadas-via-internet/"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_cpf",
+          "categoria": "multas_pendencias",
+          "pergunta": "Meu CPF aparece pendente de regularização. Onde devo verificar?",
+          "resposta": "A Receita Federal oferece consulta do cadastro e orientação para regularização. Se houver declaração de imposto de renda faltante, consulte as pendências no canal indicado pela Receita.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Consultar situação cadastral do CPF",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas?id=13362&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_titulo",
+          "categoria": "multas_pendencias",
+          "pergunta": "Como descubro se estou quite com a Justiça Eleitoral?",
+          "resposta": "Consulte os serviços eleitorais e tente emitir a certidão de quitação. Ela comprova o cumprimento das obrigações eleitorais nos termos informados pelo TSE.",
+          "fontes": [
+            {
+              "titulo": "TSE — Certidão de quitação eleitoral",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Janeiro/eleitor-em-dia-veja-como-emitir-a-certidao-de-quitacao-eleitoral"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_cnh",
+          "categoria": "multas_pendencias",
+          "pergunta": "Onde vejo se existe um bloqueio registrado na CNH?",
+          "resposta": "O serviço de consulta de habilitação da Senatran permite verificar bloqueios ativos registrados, conforme os requisitos de acesso. Procure o Detran para tratar irregularidades.",
+          "fontes": [
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — Consultar dados da habilitação",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_cpf_divida",
+          "categoria": "multas_pendencias",
+          "pergunta": "CPF regular quer dizer que não tenho dívidas?",
+          "resposta": "Não. A consulta da Receita Federal verifica a situação cadastral do CPF. Não é uma declaração de ausência de dívidas ou de regularidade fiscal.",
+          "fontes": [
+            {
+              "titulo": "Receita Federal — Consultar situação cadastral do CPF",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-cadastro-de-pessoas-fisicas?id=13362&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_bo",
+          "categoria": "multas_pendencias",
+          "pergunta": "O boletim de ocorrência elimina pendências de documentos?",
+          "resposta": "Não. Ele registra o fato comunicado. Se houver multa, restrição ou irregularidade, confirme com o órgão responsável o procedimento específico para tratar a pendência.",
+          "fontes": [
+            {
+              "titulo": "Ministério da Justiça e Segurança Pública — Boletim de ocorrência online",
+              "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
+            },
+            {
+              "titulo": "Secretaria Nacional de Trânsito (Senatran) — Consultar dados da habilitação",
+              "url": "https://www.gov.br/pt-br/servicos/consultar-online-dados-de-sua-habilitacao-de-transito"
+            }
+          ]
+        },
+        {
+          "id": "multas_pendencias_extrato",
+          "categoria": "multas_pendencias",
+          "pergunta": "Aparecer um vínculo errado no CNIS significa que perdi minhas contribuições?",
+          "resposta": "Não conclua isso apenas pela divergência. Emita o extrato, guarde comprovantes de trabalho e contribuições e procure orientação do INSS para analisar o caso.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "outros_documentos_cnis",
+          "categoria": "outros_documentos",
+          "pergunta": "O que é o extrato CNIS?",
+          "resposta": "É um documento previdenciário que reúne os vínculos, remunerações e contribuições registrados no Cadastro Nacional de Informações Sociais.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "outros_documentos_cnis_online",
+          "categoria": "outros_documentos",
+          "pergunta": "Como obtenho novamente um extrato CNIS?",
+          "resposta": "Entre no Meu INSS com sua conta gov.br, localize o serviço de extrato CNIS e siga as orientações para emitir o documento.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "outros_documentos_cnis_tipo",
+          "categoria": "outros_documentos",
+          "pergunta": "O extrato CNIS mostra apenas os empregos que tive?",
+          "resposta": "Existem modalidades que mostram vínculos e períodos, remunerações e contribuições por ano civil. Escolha o extrato adequado à finalidade do pedido.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "outros_documentos_cnis_telefone",
+          "categoria": "outros_documentos",
+          "pergunta": "O Meu INSS está indisponível. Onde busco orientação para o CNIS?",
+          "resposta": "O INSS indica a central telefônica 135 como canal para casos de indisponibilidade e situações em que seja necessário atendimento presencial.",
+          "fontes": [
+            {
+              "titulo": "Instituto Nacional do Seguro Social (INSS) — Extrato previdenciário (CNIS)",
+              "url": "https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis?id=7754&origem=servico"
+            }
+          ]
+        },
+        {
+          "id": "outros_documentos_profissional",
+          "categoria": "outros_documentos",
+          "pergunta": "Perdi uma carteira de conselho profissional. Quem emite outra?",
+          "resposta": "Procure o conselho ou entidade que emitiu a carteira. Cada profissão tem procedimentos próprios de segunda via. Não solicite a recuperação pelo Sem Documentos.",
+          "fontes": []
+        },
+        {
+          "id": "outros_documentos_comprovante",
+          "categoria": "outros_documentos",
+          "pergunta": "Uma cópia impressa de qualquer documento sempre vale como original?",
+          "resposta": "Não presuma equivalência. Cada documento tem regras de apresentação e validação. Consulte a instituição que o exige e o órgão emissor; por exemplo, a CNH tem formatos oficiais definidos.",
+          "fontes": [
+            {
+              "titulo": "Contran — Resolução 1.020/2025, art. 8º",
+              "url": "https://www.in.gov.br/web/dou/-/resolucao-contran-n-1.020-de-1-de-dezembro-de-2025-674131330"
+            }
+          ]
+        },
+        {
+          "id": "duvidas_frequentes_link",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "O aplicativo Sem Documentos substitui os portais oficiais?",
+          "resposta": "Não. Ele organiza orientações e direciona para os órgãos responsáveis. Confira sempre as regras e requisitos diretamente no serviço oficial.",
+          "fontes": []
+        },
+        {
+          "id": "duvidas_frequentes_atualizacao",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "Como verifico se as informações do aplicativo foram atualizadas?",
+          "resposta": "Abra Atualizações e Novidades e toque em Atualizar agora. Se uma nova revisão for salva, siga o aviso para reabrir o aplicativo e aplicar o conteúdo.",
+          "fontes": []
+        },
+        {
+          "id": "duvidas_frequentes_offline",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "O aplicativo guarda orientações para consulta sem internet?",
+          "resposta": "O aplicativo instalado utiliza os dados incluídos ou a última revisão disponível no aparelho. Links externos e novas atualizações precisam de conexão; no navegador, o acesso à própria página pode depender do servidor.",
+          "fontes": []
+        },
+        {
+          "id": "duvidas_frequentes_publicidade",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "Um anúncio dentro do Sem Documentos é um serviço oficial do governo?",
+          "resposta": "Não. Os espaços identificados como publicidade são separados do conteúdo informativo. Para emitir documentos, use os links indicados nas orientações oficiais.",
+          "fontes": []
+        },
+        {
+          "id": "duvidas_frequentes_contato",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "Onde informo que encontrei um link incorreto?",
+          "resposta": "Entre em contato com a BizzocchiApps pelo endereço bizzocchi.apps@gmail.com. Informe o nome da tela e do serviço com problema, sem enviar CPF, senhas ou fotos de documentos.",
+          "fontes": []
+        },
+        {
+          "id": "duvidas_frequentes_seguranca",
+          "categoria": "duvidas_frequentes",
+          "pergunta": "Devo enviar foto de documentos para receber ajuda da BizzocchiApps?",
+          "resposta": "Não. Para sugerir correções sobre o aplicativo, basta descrever a dúvida ou o problema. Use apenas os canais oficiais do órgão responsável se precisar apresentar documentação.",
           "fontes": []
         }
       ]
