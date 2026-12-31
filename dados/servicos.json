@@ -141,7 +141,7 @@
       "categoria": "cartao_sus",
       "nome": "Meu SUS Digital",
       "orgao": "Ministério da Saúde",
-      "descricao": "Consulte informações de saúde e o cartão do SUS digital usando sua conta gov.br. Para emissão de novo cartão ou impressão presencial, procure um estabelecimento de saúde.",
+      "descricao": "Acesse a versão web do Meu SUS Digital com sua conta gov.br. Se não conseguir abrir a página ou entrar no serviço, use o aplicativo oficial Meu SUS Digital ou consulte o serviço de orientações da categoria Cartão do SUS.",
       "url": "https://meususdigital.saude.gov.br/login",
       "conferidoEm": "2026-12-30"
     },
@@ -170,6 +170,24 @@
       "orgao": "Ministério das Relações Exteriores",
       "descricao": "Consulte os requisitos do documento de retorno para quem está no exterior e não consegue obter passaporte, conforme análise da repartição consular.",
       "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "meu_sus_orientacoes",
+      "categoria": "cartao_sus",
+      "nome": "Meu SUS Digital — orientações oficiais",
+      "orgao": "Ministério da Saúde",
+      "descricao": "Veja como consultar seus documentos de saúde no aplicativo oficial. Para localizar o número do Cartão Nacional de Saúde, abra Perfil e selecione o ícone do cartão. A página reúne orientações sobre acesso e problemas de funcionamento.",
+      "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao",
+      "conferidoEm": "2026-12-30"
+    },
+    {
+      "id": "cartao_sus_numero",
+      "categoria": "cartao_sus",
+      "nome": "Localizar o número do Cartão Nacional de Saúde",
+      "orgao": "Ministério da Saúde",
+      "descricao": "Consulte a orientação oficial para localizar o número do CNS e o QR Code no Meu SUS Digital.",
+      "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao/10-onde-encontro-o-numero",
       "conferidoEm": "2026-12-30"
     }
   ]

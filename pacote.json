@@ -2,14 +2,15 @@
   "manifesto": {
     "formato": 1,
     "aplicativo": "com.bizzocchiapps.semdocumentos",
-    "revisaoConteudo": 2,
+    "revisaoConteudo": 3,
     "codigoAppMinimo": 1,
     "codigoAppDisponivel": 1,
     "publicadoNaPlayStore": false,
     "dataPacote": "2026-12-30",
     "arquivoPacote": "pacote.json",
     "novidades": [
-      "Pacote inicial de atualização online, com os dados de serviços e orientações existentes."
+      "Revisão de endereços oficiais: páginas de segunda via de CNH, delegacias e CIN.",
+      "Orientações de acesso ao Meu SUS Digital e ao Cartão do SUS; alternativas para atendimento oficial."
     ]
   },
   "dados": {
@@ -211,7 +212,7 @@
               "url": "https://www.gov.br/pt-br/servicos/obter-cartao-de-cpf?id=10418&origem=servico"
             }
           ],
-          "conferidoEm": "2026-12-29"
+          "conferidoEm": "2026-12-30"
         }
       ]
     },
@@ -254,8 +255,8 @@
           "texto": "Para fatos ocorridos em São Paulo, consulte a Delegacia Eletrônica da Polícia Civil. Confira se a natureza do fato pode ser registrada online ou se é necessário atendimento presencial.",
           "fontes": [
             {
-              "titulo": "SSP-SP — Delegacia Eletrônica",
-              "url": "https://www.portal.ssp.sp.gov.br/servicos/delegacia-eletronica"
+              "titulo": "Poupatempo — Delegacia Eletrônica de São Paulo",
+              "url": "https://poupatempo.sp.gov.br/carta/58530894-E128-4E25-ADEC-AB177394802A"
             }
           ]
         },
@@ -614,7 +615,7 @@
           "categoria": "cartao_sus",
           "nome": "Meu SUS Digital",
           "orgao": "Ministério da Saúde",
-          "descricao": "Consulte informações de saúde e o cartão do SUS digital usando sua conta gov.br. Para emissão de novo cartão ou impressão presencial, procure um estabelecimento de saúde.",
+          "descricao": "Acesse a versão web do Meu SUS Digital com sua conta gov.br. Se não conseguir abrir a página ou entrar no serviço, use o aplicativo oficial Meu SUS Digital ou consulte o serviço de orientações da categoria Cartão do SUS.",
           "url": "https://meususdigital.saude.gov.br/login",
           "conferidoEm": "2026-12-30"
         },
@@ -644,6 +645,24 @@
           "descricao": "Consulte os requisitos do documento de retorno para quem está no exterior e não consegue obter passaporte, conforme análise da repartição consular.",
           "url": "https://www.gov.br/pt-br/servicos/solicitar-autorizacao-de-retorno-ao-brasil?id=10490&origem=servico",
           "conferidoEm": "2026-12-30"
+        },
+        {
+          "id": "meu_sus_orientacoes",
+          "categoria": "cartao_sus",
+          "nome": "Meu SUS Digital — orientações oficiais",
+          "orgao": "Ministério da Saúde",
+          "descricao": "Veja como consultar seus documentos de saúde no aplicativo oficial. Para localizar o número do Cartão Nacional de Saúde, abra Perfil e selecione o ícone do cartão. A página reúne orientações sobre acesso e problemas de funcionamento.",
+          "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao",
+          "conferidoEm": "2026-12-30"
+        },
+        {
+          "id": "cartao_sus_numero",
+          "categoria": "cartao_sus",
+          "nome": "Localizar o número do Cartão Nacional de Saúde",
+          "orgao": "Ministério da Saúde",
+          "descricao": "Consulte a orientação oficial para localizar o número do CNS e o QR Code no Meu SUS Digital.",
+          "url": "https://www.gov.br/saude/pt-br/composicao/seidigi/meususdigital/perguntas-e-respostas/cidadao/10-onde-encontro-o-numero",
+          "conferidoEm": "2026-12-30"
         }
       ]
     },
@@ -659,8 +678,12 @@
           "url": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/delegacias-virtuais-1"
         },
         {
-          "titulo": "Portais de trânsito — Detran Maranhão",
-          "url": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+          "titulo": "CNH Digital — Senatran (orientações e acesso)",
+          "url": "https://www.gov.br/pt-br/servicos/emitir-a-carteira-nacional-de-habilitacao-digital-cnh-e?id=10002&origem=servico"
+        },
+        {
+          "titulo": "Registrar ocorrência online — sistema federal (somente UFs participantes)",
+          "url": "https://www.gov.br/pt-br/servicos/registrar-ocorrencia-policial-online"
         }
       ],
       "estados": [
@@ -690,9 +713,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-AC",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.ac.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.ac.gov.br/servico/cnh-2a-via",
+              "fonte": "https://www.ac.gov.br/servico/cnh-2a-via"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -705,9 +728,9 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
+              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil. Se o link estadual não abrir, consulte também a referência nacional de delegacias virtuais ou procure atendimento presencial.",
               "url": "https://alagoasdigital.al.gov.br/servico/2069",
-              "fonte": "https://alagoasdigital.al.gov.br/servico/2069"
+              "fonte": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/delegacias-virtuais-1"
             },
             {
               "id": "cin",
@@ -723,9 +746,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-AL",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.al.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.al.gov.br/conteudo/procedimentos-detalhes/56d836298c36c7416c000000/",
+              "fonte": "https://www.detran.al.gov.br/conteudo/procedimentos-detalhes/56d836298c36c7416c000000/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -756,9 +779,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-AP",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.ap.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Acesse o formulário oficial de segunda via da CNH e confira os requisitos. Se você não tiver os dados solicitados, procure o atendimento do Detran-AP. Use apenas os canais oficiais.",
+              "url": "https://sisget.detran.ap.gov.br/sah/app?TRATADOR=ABREPROCESSO2VIA",
+              "fonte": "https://www.detran.ap.gov.br/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -789,9 +812,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-AM",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.am.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.am.gov.br/servicos/2a-via-de-cnh/",
+              "fonte": "https://www.detran.am.gov.br/servicos/2a-via-de-cnh/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -822,9 +845,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-BA",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.ba.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.detran.ba.gov.br/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -855,9 +878,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-CE",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://portal.detran.ce.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://portal.detran.ce.gov.br/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -870,9 +893,9 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
+              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil. Se o link estadual não abrir, consulte também a referência nacional de delegacias virtuais ou procure atendimento presencial.",
               "url": "https://delegaciaeletronica.pcdf.df.gov.br/",
-              "fonte": "https://www.agenciabrasilia.df.gov.br/documents/d/ssp/cartilha_diam-pdf?download=true#page=8"
+              "fonte": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/delegacias-virtuais-1"
             },
             {
               "id": "cin",
@@ -880,17 +903,17 @@
               "titulo": "RG / Carteira de Identidade Nacional (CIN)",
               "orgao": "Polícia Civil / Na Hora",
               "descricao": "Consulte onde solicitar a CIN, como agendar e quais documentos levar. Confira as regras locais para a primeira via ou outra via da CIN.",
-              "url": "https://nahora.df.gov.br/policia_civil",
-              "fonte": "https://nahora.df.gov.br/policia_civil"
+              "url": "https://www.nahora.df.gov.br/policia_civil/",
+              "fonte": "https://www.nahora.df.gov.br/policia_civil/"
             },
             {
               "id": "cnh",
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-DF",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.df.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.detran.df.gov.br/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -921,9 +944,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-ES",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.es.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://detran.es.gov.br/habilitacao/servicos-de-2-via-de-cnh",
+              "fonte": "https://detran.es.gov.br/habilitacao/servicos-de-2-via-de-cnh"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -954,9 +977,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-GO",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.go.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.go.gov.br/servicos/servico/solicitar-segunda-via-da-carteira-nacional-de-habilitacao-cnh"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -987,9 +1010,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-MA",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.ma.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=19297",
+              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=19297"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1004,7 +1027,7 @@
               "orgao": "Polícia Civil / Segurança Pública",
               "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
               "url": "https://delegaciadigital.pjc.mt.gov.br/",
-              "fonte": "https://delegaciadigital.pjc.mt.gov.br/"
+              "fonte": "https://portal.mt.gov.br/catalog/registrar-boletim-de-ocorrencia"
             },
             {
               "id": "cin",
@@ -1020,9 +1043,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-MT",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.mt.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.mt.gov.br/en/servicos/-/asset_publisher/hYyKp74LQRxb/?c=9895454&e=10062270",
+              "fonte": "https://www.detran.mt.gov.br/en/servicos/-/asset_publisher/hYyKp74LQRxb/?c=9895454&e=10062270"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1053,9 +1076,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-MS",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.ms.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.detran.ms.gov.br/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1086,9 +1109,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Coordenadoria Estadual de Gestão do Trânsito (CET-MG)",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://transito.mg.gov.br/",
-              "fonte": "https://transito.mg.gov.br/publico/img/upload/files/ReqTransfProntuario2025.pdf"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.mg.gov.br/agendamento_servico/solicitacao-2a-da-cnh",
+              "fonte": "https://www.mg.gov.br/agendamento_servico/solicitacao-2a-da-cnh"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1101,9 +1124,9 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
+              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil. Se o link estadual não abrir, consulte também a referência nacional de delegacias virtuais ou procure atendimento presencial.",
               "url": "https://www.delegaciavirtual.pa.gov.br/#/",
-              "fonte": "https://cetran.segup.pa.gov.br/materias/estado-lanca-aplicativo-para-prevenir-pratica-de-furtos-e-roubos-de-celulares/"
+              "fonte": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/delegacias-virtuais-1"
             },
             {
               "id": "cin",
@@ -1119,9 +1142,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-PA",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.pa.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.detran.pa.gov.br/conteudo/112/2-via-da-cnh"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1152,9 +1175,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-PB",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.pb.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.pb.gov.br/servi%C3%A7os/habilita%C3%A7%C3%A3o/solicitar-segunda-via-de-carteira-nacional-de-habilita%C3%A7%C3%A3o-cnh/",
+              "fonte": "https://www.detran.pb.gov.br/servi%C3%A7os/habilita%C3%A7%C3%A3o/solicitar-segunda-via-de-carteira-nacional-de-habilita%C3%A7%C3%A3o-cnh/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1185,9 +1208,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-PR",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.pr.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.pr.gov.br/servicos/Motorista/Carteira-de-motorista/Solicitar-a-emissao-da-2a-via-da-carteira-de-motorista-w5o78NMa",
+              "fonte": "https://www.detran.pr.gov.br/servicos/Motorista/Carteira-de-motorista/Solicitar-a-emissao-da-2a-via-da-carteira-de-motorista-w5o78NMa"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1218,9 +1241,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-PE",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.pe.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.pe.gov.br/segunda-via-de-cnh/",
+              "fonte": "https://www.detran.pe.gov.br/segunda-via-de-cnh/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1251,9 +1274,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-PI",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.pi.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://portal.pi.gov.br/detran/duvidas-frequentes-cnh-2/",
+              "fonte": "https://portal.pi.gov.br/detran/duvidas-frequentes-cnh-2/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1268,7 +1291,7 @@
               "orgao": "Polícia Civil / Segurança Pública",
               "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
               "url": "https://delegaciaonline.pcivil.rj.gov.br/",
-              "fonte": "https://www.policiacivil.rj.gov.br/cartaservico.pdf#page=27"
+              "fonte": "https://delegaciaonline.pcivil.rj.gov.br/assets/manual/manual_do_usuario.pdf#page=5"
             },
             {
               "id": "cin",
@@ -1284,9 +1307,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-RJ",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.rj.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://detran.rj.gov.br/todos-os-servicos/servicos-hab/2-via-de-habilitacao.html",
+              "fonte": "https://detran.rj.gov.br/todos-os-servicos/servicos-hab/2-via-de-habilitacao.html"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1317,9 +1340,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-RN",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.rn.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.rn.gov.br/postagem/segunda-via-da-cnh/",
+              "fonte": "https://www.detran.rn.gov.br/postagem/segunda-via-da-cnh/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1333,8 +1356,8 @@
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
               "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
-              "url": "https://www.policia.rs.gov.br/carta-de-servicos/servicos?servico=668",
-              "fonte": "https://www.policia.rs.gov.br/carta-de-servicos/servicos?servico=668"
+              "url": "https://www.pc.rs.gov.br/carta-de-servicos/servicos?servico=668",
+              "fonte": "https://www.pc.rs.gov.br/carta-de-servicos/servicos?servico=668"
             },
             {
               "id": "cin",
@@ -1350,9 +1373,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-RS",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.rs.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.servicos.rs.gov.br/servico/3068/solicitar-a-2a-via-da-carteira-de-habilitacao",
+              "fonte": "https://www.servicos.rs.gov.br/servico/3068/solicitar-a-2a-via-da-carteira-de-habilitacao"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1383,9 +1406,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-RO",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.ro.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "O Governo de Rondônia informa como acessar a Central de Serviços do Detran-RO, que oferece a solicitação de segunda via da CNH. Abra a Central pelo link indicado na página e confira requisitos e atendimento.",
+              "url": "https://rondonia.ro.gov.br/central-de-servicos-do-detran-ro-elimina-filas-e-agiliza-atendimentos-para-populacao/",
+              "fonte": "https://rondonia.ro.gov.br/central-de-servicos-do-detran-ro-elimina-filas-e-agiliza-atendimentos-para-populacao/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1416,9 +1439,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-RR",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.rr.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.detran.rr.gov.br/central-de-atendimento/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1449,9 +1472,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-SC",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.sc.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.detran.sc.gov.br/segunda-via-cnh/",
+              "fonte": "https://www.detran.sc.gov.br/segunda-via-cnh/"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1464,16 +1487,16 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
-              "url": "https://www.portal.ssp.sp.gov.br/servicos/delegacia-eletronica",
-              "fonte": "https://www.portal.ssp.sp.gov.br/servicos/delegacia-eletronica"
+              "descricao": "Consulte a carta de serviço da Delegacia Eletrônica de São Paulo. Use o botão Iniciar na página oficial, confirme as ocorrências aceitas e procure atendimento presencial se necessário.",
+              "url": "https://poupatempo.sp.gov.br/carta/58530894-E128-4E25-ADEC-AB177394802A",
+              "fonte": "https://poupatempo.sp.gov.br/carta/58530894-E128-4E25-ADEC-AB177394802A"
             },
             {
               "id": "cin",
               "categoria": "rg",
               "titulo": "RG / Carteira de Identidade Nacional (CIN)",
               "orgao": "Poupatempo",
-              "descricao": "Consulte onde solicitar a CIN, como agendar e quais documentos levar. Confira as regras locais para a primeira via ou outra via da CIN.",
+              "descricao": "Este serviço é para segunda via da CIN emitida anteriormente em São Paulo. Se você nunca emitiu CIN ou se o documento anterior foi emitido em outra UF, consulte as opções de emissão do Poupatempo e confirme os requisitos. Confira taxas e hipóteses de isenção na página oficial.",
               "url": "https://www.poupatempo.sp.gov.br/carta/4FC0FEE9-9E3F-4220-8A73-9C49BFDD7288",
               "fonte": "https://www.poupatempo.sp.gov.br/carta/4FC0FEE9-9E3F-4220-8A73-9C49BFDD7288"
             },
@@ -1482,9 +1505,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-SP",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
+              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento. Se o portal estiver indisponível, procure atendimento do Detran da sua UF; o serviço nacional de CNH Digital está nas referências abaixo.",
               "url": "https://www.detran.sp.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "fonte": "https://www.poupatempo.sp.gov.br/carta/D6BB72BC-80D9-4AC4-924C-7C8503F37367"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1497,9 +1520,9 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
-              "url": "https://portalcidadao.ssp.se.gov.br/DelegaciaVirtual",
-              "fonte": "https://portalcidadao.ssp.se.gov.br/DelegaciaVirtual"
+              "descricao": "Consulte as etapas oficiais para registrar ocorrência online em Sergipe, pelo sistema nacional de Delegacia Virtual. Se o fato não for aceito pelo canal eletrônico, procure a Polícia Civil.",
+              "url": "https://www.se.gov.br/servicos/548",
+              "fonte": "https://www.se.gov.br/servicos/548"
             },
             {
               "id": "cin",
@@ -1515,9 +1538,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-SE",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.se.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://www.se.gov.br/servicos/632",
+              "fonte": "https://www.se.gov.br/servicos/632"
             }
           ],
           "conferidoEm": "2026-12-30"
@@ -1530,9 +1553,9 @@
               "categoria": "boletim_ocorrencia",
               "titulo": "Boletim de ocorrência",
               "orgao": "Polícia Civil / Segurança Pública",
-              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil.",
+              "descricao": "Se o fato aconteceu nesta UF, consulte as ocorrências aceitas pelo canal eletrônico. Se não houver opção adequada, procure atendimento presencial da Polícia Civil. Se o link estadual não abrir, consulte também a referência nacional de delegacias virtuais ou procure atendimento presencial.",
               "url": "https://www2.ssp.to.gov.br/delegaciavirtual",
-              "fonte": "https://central3.to.gov.br/arquivo/512105/#page=12"
+              "fonte": "https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/celular-seguro/delegacias-virtuais-1"
             },
             {
               "id": "cin",
@@ -1548,9 +1571,9 @@
               "categoria": "cnh",
               "titulo": "CNH — segunda via e atendimento",
               "orgao": "Detran-TO",
-              "descricao": "No portal de trânsito, procure Habilitação e segunda via da CNH. Confira o procedimento aplicável ao estado de registro da sua habilitação, inclusive eventual transferência, taxas e agendamento.",
-              "url": "https://www.detran.to.gov.br/",
-              "fonte": "https://www.detran.ma.gov.br/inicio/paginas/Pagina.xhtml?id=4309"
+              "descricao": "Consulte a página oficial sobre a segunda via da CNH. Confira as condições do Detran responsável, requisitos, taxas e modalidade de atendimento antes de solicitar. Se sua CNH foi registrada em outra UF, confirme se há necessidade de transferência.",
+              "url": "https://servicos.to.gov.br/servico_detalhado.aspx?cod_assunto_documento_tipo=8485",
+              "fonte": "https://servicos.to.gov.br/servico_detalhado.aspx?cod_assunto_documento_tipo=8485"
             }
           ],
           "conferidoEm": "2026-12-30"
